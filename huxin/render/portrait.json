@@ -1,0 +1,99 @@
+{
+  "sha256": "4f51426ad4ffbaa8fbf10b4157b3a8d31a8ebfc25a10f3cbedf974701cc08dc5",
+  "input_sha256": "497f67ab2bef0960411d77a46c3c8c8f68362dba51f8a7e2adca0ff6ae0bbd90",
+  "strands": [
+    {
+      "original": "髭.010",
+      "object": "客一近景 • 髭.010",
+      "strands": 800,
+      "controls": 7
+    },
+    {
+      "original": "髭.011",
+      "object": "客一近景 • 髭.011",
+      "strands": 359,
+      "controls": 7
+    },
+    {
+      "original": "髭.012",
+      "object": "客一近景 • 髭.012",
+      "strands": 204,
+      "controls": 7
+    },
+    {
+      "original": "髭.013",
+      "object": "客一近景 • 髭.013",
+      "strands": 107,
+      "controls": 7
+    },
+    {
+      "original": "髭.014",
+      "object": "客一近景 • 髭.014",
+      "strands": 250,
+      "controls": 7
+    },
+    {
+      "original": "须 • 鬓颊.010",
+      "object": "客一近景 • 须 • 鬓颊.010",
+      "strands": 470,
+      "controls": 3
+    },
+    {
+      "original": "须 • 鬓颊.011",
+      "object": "客一近景 • 须 • 鬓颊.011",
+      "strands": 248,
+      "controls": 3
+    },
+    {
+      "original": "须 • 鬓颊.012",
+      "object": "客一近景 • 须 • 鬓颊.012",
+      "strands": 122,
+      "controls": 3
+    },
+    {
+      "original": "须 • 鬓颊.013",
+      "object": "客一近景 • 须 • 鬓颊.013",
+      "strands": 57,
+      "controls": 3
+    },
+    {
+      "original": "须 • 鬓颊.014",
+      "object": "客一近景 • 须 • 鬓颊.014",
+      "strands": 110,
+      "controls": 3
+    },
+    {
+      "original": "颏须.010",
+      "object": "客一近景 • 颏须.010",
+      "strands": 2332,
+      "controls": 8
+    },
+    {
+      "original": "颏须.011",
+      "object": "客一近景 • 颏须.011",
+      "strands": 1185,
+      "controls": 8
+    },
+    {
+      "original": "颏须.012",
+      "object": "客一近景 • 颏须.012",
+      "strands": 602,
+      "controls": 8
+    },
+    {
+      "original": "颏须.013",
+      "object": "客一近景 • 颏须.013",
+      "strands": 289,
+      "controls": 8
+    },
+    {
+      "original": "颏须.014",
+      "object": "客一近景 • 颏须.014",
+      "strands": 508,
+      "controls": 8
+    }
+  ],
+  "first": 2419,
+  "last": 2500,
+  "voice": "echo3"
+}

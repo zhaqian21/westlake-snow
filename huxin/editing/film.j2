@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>湖心亭看雪 · 雪夜电影手卷</title>
+<style>
+@font-face{font-family:Kai;src:url('master/fonts/LXGWWenKai-Regular.ttf') format('truetype');font-display:swap}
+@font-face{font-family:Song;src:url('master/fonts/NotoSerifCJKsc-Regular.otf') format('opentype');font-display:swap}
+:root{--paper:#f4f1e8;--haze:#e9e5d9;--eave:#252f31;--lake:#142428;--snow:#f9f6e9;--spirit:#813220;--gold:#dcb889;--wash:#526164;--line:#b7b4a4;--mist:#a6b9bd;--ember:#ba4b36;--rule:rgba(202,213,212,.28);--shade:rgba(10,27,34,.50);--ghost:rgba(245,243,233,.07);--page:min(89vw,1512px);--serif:Song,serif;--script:Kai,serif;}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{font:16px/1.95 var(--serif);background:var(--paper);color:var(--eave);margin:0;-webkit-font-smoothing:antialiased}::selection{background:var(--gold);color:var(--lake)}a{color:inherit;text-decoration:none}button,input,summary{font:inherit}button,summary{cursor:pointer}button{background:none;color:inherit;border:none;padding:0}button:hover,a:hover{color:var(--spirit)}button:disabled{cursor:default;opacity:.4}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:5px}figure,p,h1,h2,h3,h4,blockquote,dl,dd{margin:0}img,video{display:block;max-width:100%}h1,h2,h3,h4{font-weight:400;line-height:1.44}h2{font:clamp(36px,4.25vw,70px)/1.24 var(--script);letter-spacing:.055em}h3{font:32px/1.33 var(--script)}p{letter-spacing:.016em}.wrap{width:var(--page);margin-inline:auto}.rubric{color:var(--spirit);font-size:13px;letter-spacing:.22em;display:flex;align-items:center;gap:1.2em}.rubric:before{content:"";display:block;background:currentColor;width:37px;height:1px}.intro{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:end;padding:clamp(58px,8.4vw,145px) 0 clamp(30px,3.4vw,74px)}.intro h2{margin-top:14px}.intro>p{max-width:34em;padding-bottom:2px;color:var(--wash);font-size:clamp(15px,1.28vw,19px);justify-self:end}
+.mono{font-feature-settings:"tnum";letter-spacing:.08em;font-size:13px}a.under{border-bottom:1px solid currentColor;padding-bottom:3px}.sep{color:var(--line);margin:0 1em}.dark{background:var(--lake);color:var(--snow)}.dark a:hover,.dark button:hover,.dark .rubric{color:var(--gold)}.dark .intro p{color:var(--mist)}
+/* Mountains, an open sky, and the small boat are kept inside the frame. */
+.cover{height:clamp(630px,92vh,1120px);position:relative;isolation:isolate;overflow:hidden;background:var(--lake);color:var(--snow)}
+.cover img,.cover:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:49% 60%;z-index:-2}
+.cover:after{content:"";background:linear-gradient(to bottom,rgba(17,36,42,.39),rgba(53,75,83,.09) 26%,transparent 61%,rgba(11,28,32,.69));z-index:-1}
+.top,.bottom,.coverBody{width:var(--page);margin-inline:auto;display:flex;align-items:center;justify-content:space-between}.top{height:88px;border-bottom:1px solid var(--rule);gap:20px}.brand{font-size:15px;letter-spacing:.26em;display:flex;align-items:center;gap:12px}.brand svg{width:47px;height:35px}.top nav{display:flex;gap:clamp(25px,3vw,60px);font-size:15px;letter-spacing:.15em}.cover a:hover{color:var(--snow);text-decoration:underline;text-underline-offset:7px}.coverBody{position:absolute;inset:14% 0 15%;justify-content:flex-end;align-items:center}.inscription{margin-right:12%;display:flex;flex-direction:row-reverse;gap:clamp(16px,1.9vw,39px);align-items:flex-start;filter:drop-shadow(0 3px 17px rgba(20,31,37,.46))}.inscription h1{writing-mode:vertical-rl;letter-spacing:.105em;line-height:1.12;font-size:clamp(68px,min(7.4vw,10.2vh),120px);font-family:var(--script)}.ink{writing-mode:vertical-rl;font-size:clamp(15px,1.38vw,21px);letter-spacing:.25em;margin-top:9px}.seal{display:block;width:33px;border:1px solid var(--snow);outline:3px solid var(--ember);background:var(--ember);font:21px/1.13 var(--script);padding:4px 0;color:var(--snow);text-align:center;margin:23px 0 0 -6px;transform:rotate(-2deg)}.bottom{position:absolute;bottom:5%;left:0;right:0;align-items:flex-end;gap:1em}.bottom blockquote{font:clamp(22px,2.2vw,36px)/1.7 var(--script);letter-spacing:.06em}.bottom small{display:block;color:var(--snow);opacity:.84;letter-spacing:.23em;margin-top:10px}.bottom a{white-space:nowrap;display:flex;gap:25px;align-items:center;line-height:2.8;letter-spacing:.18em;border-bottom:1px solid var(--snow)}.bottom a span{font-size:23px}
+@keyframes enter{from{opacity:0;transform:translateY(18px)}}.inscription>*{animation:enter 1.42s .18s both}.inscription>div{animation-delay:.46s}.bottom{animation:enter 1.35s .6s both}
+/* Frame reader */
+#reader{padding-bottom:clamp(38px,6vw,95px)}.screen{display:grid;grid-template-columns:minmax(0,2.85fr) minmax(265px,1fr);gap:clamp(26px,3.5vw,70px);align-items:start}.view{scroll-margin-top:27px;position:relative;background:var(--eave);isolation:isolate;aspect-ratio:16/9;overflow:hidden}.view>img,.view video{width:100%;height:100%;object-fit:contain}.view #sub{position:absolute;bottom:6%;left:0;right:0;color:var(--snow);text-align:center;font-size:clamp(14px,1.47vw,23px);text-shadow:0 1px 4px var(--lake),0 1px 10px var(--lake);pointer-events:none}.controls{display:flex;gap:16px;align-items:center;min-height:58px;font-size:14px}.controls>button{white-space:nowrap;flex-shrink:0;min-width:39px;min-height:36px;color:var(--gold);font-family:var(--script);font-size:18px}.controls>input{width:100%;min-width:35px;height:4px;accent-color:var(--gold);cursor:pointer}.controls>span{white-space:nowrap;font-size:13px}.meta{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--rule);padding:8px 0 23px;color:var(--mist);font-size:13px}.meta strong{font:normal 18px var(--script);color:var(--gold)}.copy h3{font-size:clamp(29px,2.6vw,47px);margin:25px 0 12px}.copy p{color:var(--mist);line-height:1.92;font-size:clamp(14px,1.1vw,17px)}.copy blockquote{margin-top:1.1em;font-size:clamp(15px,1.3vw,20px);color:var(--snow);font-family:var(--script);white-space:pre-line;line-height:1.64}.bits{display:flex;align-items:center;gap:12px;border-top:1px solid var(--rule);margin-top:24px;padding-top:16px;flex-wrap:wrap;color:var(--mist);font-size:13px}.steps{display:flex;gap:22px;margin-top:22px;align-items:center}.steps button{color:var(--snow);font-size:15px}.steps a{margin-left:auto;color:var(--gold);font-size:14px}
+.chapter{display:flex;align-items:center;gap:7px;margin:27px 0 12px}.chapter button{display:flex;align-items:center;gap:1em;flex:1;border-top:1px solid var(--rule);padding:12px 0;justify-content:flex-start;letter-spacing:.06em;font-family:var(--script);font-size:20px}.chapter button span{font:13px var(--serif);color:var(--mist);margin-left:.14em}.chapter button.active,.chapter button.active span{border-color:var(--gold);color:var(--gold)}
+.reel{display:flex;gap:8px;overflow:auto;padding:4px 0 17px;scrollbar-width:thin;scrollbar-color:var(--mist) var(--lake)}.reel button{display:block;position:relative;flex:0 0 clamp(140px,12.2vw,222px);text-align:left;color:var(--mist)}.reel button img{aspect-ratio:16/9;object-fit:cover;opacity:.6;width:100%;border-bottom:3px solid transparent}.reel button span{font-size:13px;display:block;padding:7px 0 0;letter-spacing:.06em}.reel button.active img,.reel button:hover img{border-color:var(--gold);opacity:1}.reel button.active span{color:var(--gold)}.footnote{font-size:13px;letter-spacing:.05em;display:flex;justify-content:space-between;gap:15px;color:var(--mist);align-items:center;padding-top:18px}.footnote a{border-bottom:1px solid var(--rule)}.footnote .pages{display:flex;gap:22px;flex-wrap:wrap}.sleeve{display:flex;gap:5vw;align-items:center;padding:0 0 8vw}.sleeve img{width:100%}.portraits{width:57%;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:3vw;align-items:center}.castNav{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);margin:40px auto 34px;gap:12px}.castNav button{flex:1;padding:14px 0;font:clamp(18px,1.9vw,27px) var(--script);border-bottom:3px solid transparent;transform:translateY(1px)}.castNav button.active{border-bottom-color:var(--spirit);color:var(--spirit)}.bio .rubric{font-size:13px;letter-spacing:.08em}.bio h3{font-size:clamp(37px,3.3vw,55px);margin:15px 0}.bio p{line-height:1.8;max-width:30em;color:var(--wash);margin-bottom:19px}.bio p.lead{color:var(--eave);font:clamp(18px,1.42vw,25px)/1.54 var(--script)}.bio button{color:var(--spirit);border-bottom:1px solid var(--spirit);font-size:15px}.castStill{width:38%}.castStill figcaption,.proof figcaption{display:flex;justify-content:space-between;gap:14px;font-size:13px;color:var(--wash);padding-top:13px}.castStill figcaption span:first-child,.proof figcaption span:first-child{font-family:var(--script);font-size:18px;color:var(--eave)}.proofShelf{display:grid;grid-template-columns:1fr 1fr;gap:42px 3vw}.proofShelf img{width:100%}.proofShelf a:hover img,.castStill button:hover img{outline:2px solid var(--spirit);outline-offset:5px}.testzone{border-top:1px solid var(--line);padding-bottom:8vw}
+
+#archive{background:var(--haze);padding-bottom:6.5vw}.artwork{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:40px 2.1vw;margin-bottom:5vw}.artwork img{width:100%;height:100%;object-fit:contain}.artwork a>a{display:block}.artwork strong{display:block;font-size:18px;font-weight:400;padding:17px 0 6px}.artwork small{color:var(--wash);font-size:13px;line-height:1.65;display:block}.mat{height:clamp(186px,19vw,300px);padding:17px;background:var(--paper);display:block;transition:background .25s}.artwork a:hover .mat{background:var(--snow)}.artwork a:hover strong{color:var(--spirit)}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}summary{padding:23px 0;display:flex;gap:1em;justify-content:space-between;align-items:center;font:clamp(21px,2.25vw,33px) var(--script);list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'＋';font-weight:400;font-family:var(--script);color:var(--spirit)}details[open] summary:after{content:'−'}.essay{max-width:1140px;margin:10px auto 75px}.essay p,.essay ul,.essay blockquote{margin:1em 0;line-height:2.09}.essay h1{display:none}.essay h2{font:32px var(--script);padding-top:28px}.essay a{color:var(--spirit);text-decoration:underline;text-underline-offset:.29em;text-decoration-thickness:1px}.essay blockquote{border-left:1px solid var(--spirit);padding-left:28px;color:var(--wash);font-size:14px}.references{max-width:100%;overflow:auto}table{border-collapse:collapse;margin:25px 0;min-width:640px;font-size:15px}th,td{border-bottom:1px solid var(--line);text-align:left;vertical-align:top;padding:14px 22px 14px 0}th{color:var(--spirit);font-weight:400}td:first-child{width:20%}td:nth-child(2){width:39%}
+.packs{display:grid;grid-template-columns:1fr 1fr;gap:0 6vw}.packs a{display:grid;grid-template-columns:auto 1fr auto;gap:1.22em;align-items:center;padding:20px 0;border-top:1px solid var(--line)}.packs a span{font:22px var(--script)}.packs a small{text-align:right;color:var(--wash)}.packs a i{font:22px var(--script);color:var(--spirit)}.sfx{margin:42px 0 0}.soundTable{display:grid;grid-template-columns:1fr 1fr;gap:0 7vw;padding-bottom:36px}.soundTable label{display:flex;align-items:center;gap:19px;font-size:15px;padding:13px 0;white-space:nowrap}.soundTable audio{width:100%;height:42px;min-width:0}.colophon{margin-top:8vw;padding:56px 0 69px}.colophon .wrap{display:flex;align-items:center;gap:1.5rem;justify-content:space-between;flex-wrap:wrap}.colophon h3{font-size:31px}.colophon span{color:var(--mist);font-size:13px;letter-spacing:.12em}.colophon a{font:18px var(--script)}.sr{position:absolute;overflow:hidden;width:1px;height:1px;clip-path:inset(50%)}.zoom{cursor:zoom-in}dialog{padding:0;background:var(--lake);color:var(--snow);border:none;max-width:95vw;max-height:95vh}dialog::backdrop{background:rgba(7,18,24,.89)}dialog img{max-height:84vh;max-width:93vw;object-fit:contain;margin:auto}dialog header{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;gap:28px}dialog header button{font-size:15px}dialog header button:hover{color:var(--gold)}dialog header span{font-family:var(--script);font-size:22px}
+@media(max-width:1040px){.screen{grid-template-columns:1fr}.copy{display:grid;grid-template-columns:.9fr 1.3fr;gap:0 32px}.meta,.steps{grid-column:1/-1}.copy h3{grid-column:1;align-self:start;margin:16px 0}.copy p{grid-area:2/2/4/3;align-self:start;margin-top:18px}.copy blockquote{grid-column:1;margin-top:0}.bits{grid-column:1/-1}.sleeve{gap:4vw;align-items:start}.portraits{width:67%;grid-template-columns:.85fr 1fr}.castStill{width:29%}.castStill figcaption{flex-direction:column;gap:0}.artwork{grid-template-columns:repeat(3,1fr)}.packs a{gap:.6em}.packs a small{font-size:12px}.packs a span{font-size:19px}.cover{height:clamp(612px,86vh,920px)}}
+@media(max-width:740px){:root{--page:88vw}.cover{height:85svh;min-height:570px;max-height:860px}.cover img{object-position:37% 50%}.coverBody{inset:14% 0 20%;}.inscription{margin-right:3%}.inscription h1{font-size:clamp(51px,8.9svh,78px)}.ink{font-size:14px}.seal{font-size:18px;width:27px}.bottom{display:block}.bottom a{display:inline-flex;margin-top:12px;line-height:1.62;font-size:15px}.bottom blockquote{font-size:20px}.bottom small{font-size:11px;letter-spacing:.1em;margin-top:3px}.top{height:70px;gap:6px}.brand{gap:3px;font-size:0}.brand svg{width:37px}.top nav{font-size:13px;gap:4.5vw;letter-spacing:.01em}.intro{display:block}.intro p{margin-top:18px;font-size:15px}.screen{gap:12px}.controls{gap:9px}.controls>span{font-size:11px}.controls>button{font-size:16px}.meta{padding-bottom:12px}.copy{display:block}.copy h3{margin:16px 0 6px}.copy p{margin:0}.copy blockquote{margin-top:10px}.bits{margin-top:15px;padding-top:12px}.steps{margin-top:13px}.chapter{margin-top:20px}.chapter button{font-size:17px;justify-content:center}.chapter button span{display:none}.footnote{align-items:start;flex-direction:column}.footnote .pages{gap:14px}.castNav{margin:25px auto;gap:3px}.castNav button{font-size:16px}.sleeve{display:grid;grid-template-columns:1fr;gap:26px;margin-bottom:30px}.portraits{width:100%;display:grid;grid-template-columns:42% auto;align-items:start;gap:4vw}.bio h3{font-size:31px;margin:8px 0 10px}.bio p{font-size:14px;margin:0 0 12px}.bio p.lead{font-size:17px}.bio .rubric{font-size:12px}.bio .rubric:before{display:none}.castStill{width:100%}.castStill figcaption{flex-direction:row}.proofShelf{grid-template-columns:1fr;gap:28px}.proof figcaption{gap:4px;font-size:12px;flex-wrap:wrap}.proof figcaption span:first-child{font-size:16px}.testzone{padding-bottom:55px}.artwork{grid-template-columns:1fr 1fr;gap:28px 4vw;margin-bottom:47px}.artwork strong{font-size:16px}.mat{height:46vw;padding:8px}.packs,.soundTable{grid-template-columns:1fr}.packs a span{font-size:18px}.packs a small{font-size:12px}.essay{font-size:14px}.essay h2{font-size:25px}.colophon .wrap{align-items:start;flex-direction:column}.colophon h3{font-size:27px}.colophon{padding:40px 0}.colophon span{font-size:12px}.zoom{width:100%}.castStill button{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*:after,*:before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.cover{height:250mm;break-after:page}.screen,.sleeve,.proof,.artwork figure{break-inside:avoid}.reel,.controls,.steps,.sfx,nav{display:none}.frame,.copy{color:var(--eave)}}
+</style></head><body id="top">
+<header class="cover">
+<img src="art/film-stills/x1789.jpg" alt="薄雾遮住西湖远山，湖心亭和孤舟渐渐小成两点。">
+<div class="top"><div class="brand">
+<svg viewBox="0 0 70 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5" aria-hidden="true"><path d="M5 41h60M13 37h44M22 35V24m26 11V24M10 20q7 10 25-6 18 16 25 6-6 8-14 6H24q-8 2-14-6Zm9-10q5 6 16-5 11 11 16 5-3 7-8 6H27q-5 1-8-6Zm16-8v4M25 34h20M8 46h35m7 0h8"/></svg>陶庵梦忆　卷三</div>
+<nav aria-label="章节"><a href="#reader">正片</a><a href="#people">人物</a><a href="#light">剧照</a><a href="#archive">考据</a><a href="#files">工程</a></nav></div>
+<div class="coverBody"><div class="inscription"><h1>湖心亭看雪</h1><div><div class="ink">张岱　崇祯五年十二月</div><span class="seal">初<br>更</span></div></div></div>
+<div class="bottom"><div><blockquote>湖中焉得更有此人！</blockquote><small>西湖　　雪夜　　五人　　三十七镜</small></div><a href="#reader">看正片<span>↓</span></a></div></header>
+<section id="reader" class="dark"><div class="wrap">
+<div class="intro"><div><div class="rubric">壹　正片</div><h2>湖心相逢</h2></div><p>离岸时，他只望着雪。到了湖心，才发现檐下早已有两个人。等船转过身，他回头去看那处灯火。</p></div>
+<div class="screen">
+<div><div class="view" id="scene">
+{% if media %}<video id="player" src="{{ media }}" preload="metadata" poster="art/film-stills/0209.jpg" playsinline aria-label="湖心亭看雪正片"></video>
+{% else %}<img id="still" src="art/film-stills/0209.jpg" alt="雪夜临水屋檐"><audio preload="metadata" id="player" src="{{audio}}"></audio><div id="sub" aria-hidden="true"></div>
+{% endif %}</div>
+<div class="controls"><button id="play" aria-label="播放">播放</button><input aria-label="全片进度" id="scrub" type="range" min="0" max="180" step=".041666667" value="0"><span><span id="stamp">00:00</span> / 03:00</span><button id="full" aria-label="全屏">全屏</button></div></div>
+<div class="copy"><div class="meta"><strong id="number">01　初更</strong><span id="timecode" class="mono">00:00:00</span></div>
+<h3 id="name">大雪三日</h3><p id="action"></p><blockquote id="line"></blockquote>
+<div class="bits"><span id="lens"></span><span id="aperture"></span><span id="duration"></span></div>
+<div class="steps"><button id="back" aria-label="上一镜">← 上一镜</button><button id="forward" aria-label="下一镜">下一镜 →</button><a id="stillOpen" target="_blank" href="art/film-stills/0209.jpg">看剧照 ↗</a></div></div></div>
+<div class="chapter">{% for cn,s,q,a,b in parts %}<button data-shot="{{a-1}}" data-end="{{b-1}}"><span>{{cn}}</span>{{s}}</button>{%endfor%}</div>
+<div class="reel" id="reel" aria-label="镜头索引">{% for s in shots %}<button type="button" data-shot="{{loop.index0}}"><img src="{{s.still}}" alt=""><span>{{'%02d'|format(s.id)}}　{{s.shot}}</span></button>{% endfor %}</div>
+<div class="footnote"><span>{{ mediaInfo }}　 · 　三位合成声线</span><div class="pages"><span>分镜图版</span>{% for i in range(1,5) %}<a href="art/卷{{i}}.jpg" target="_blank">卷{{'一二三四'[i-1]}} ↗</a>{%endfor%}</div></div>
+</div></section>
+
+<main>
+<section class="wrap" id="people"><div class="intro"><div><div class="rubric">贰　人物</div><h2>同一场雪里的人</h2></div><p>原文没有交代两位客人的名字。镜头让观众先从服色、须形和目光认出他们，再听见那一声招呼。</p></div>
+<button class="zoom" type="button" data-zoom="art/cast/ensemble.png" data-caption="试装 · 从左到右依次为舟子、余、金陵两客、童子"><img loading="lazy" src="art/cast/ensemble.jpg" width="2320" height="1044" style="height:auto" alt="舟子、文士、两位金陵客和童子的全身试装"></button>
+<div class="castNav" aria-label="从左到右选择一人">{% for c in cast %}<button data-cast="{{loop.index0}}" aria-pressed="false">{{c[1]}}</button>{%endfor%}</div>
+<div class="sleeve">
+<div class="portraits"><button class="zoom" id="faceBtn" type="button" data-zoom="art/cast/yu.png"><img src="art/cast/yu.jpg" id="face" alt="余" loading="lazy" width="720" height="900" style="height:auto"></button><div class="bio"><div class="rubric" id="robe"></div><h3 id="role">余</h3><p id="lead" class="lead"></p><p id="portrait"></p><button id="seeScene">回到本镜 ↑</button></div></div>
+<figure class="castStill"><button class="zoom" id="roleBtn" data-zoom="art/film-stills/0951.jpg" type="button"><img src="art/film-stills/0951.jpg" alt="舟中侧影" id="rolePhoto" loading="lazy"></button><figcaption><span id="roleTitle"></span><span id="roleTime"></span></figcaption></figure>
+</div></section>
+<section class="wrap testzone" id="light"><div class="intro"><div><div class="rubric">叁　剧照</div><h2>银白与炭红</h2></div><p>舟中的炉火靠近手背，亭中的炉火隔着壶与水汽。把窗、灯和炭火留在低处，让冷的天空映在屋瓦和船舷上。</p></div>
+<div class="proofShelf">{% for p in proofs %}<a href="{{p.filename}}" target="_blank" class="proof zoom"><figure><img src="{{p.thumb}}" alt="{{p.label}} 4K 原始画面" loading="lazy"><figcaption><span>{{p.label}} ↗</span><span>第 {{p.frame}} 帧　 · 　16 位 PNG</span></figcaption></figure></a>{% endfor %}</div>
+<div class="footnote" style="color:var(--wash);margin-top:19px"><span>单击图像打开 3840 × 2160 的 16 位 PNG 原图</span><span>Blender Cycles　 · 　自适应采样上限 32　 · 　4K</span></div></section>
+<section id="archive"><div class="wrap"><div class="intro"><div><div class="rubric">肆　考据</div><h2>画里寻衣，器中寻形</h2></div><p>明代晚期的湖心亭已改建为清喜阁。史料留下了露台和石栏的线索，灯下有几根柱、酒壶是什么颜色，则从画作、器物和表演需要中推想。</p></div>
+<div class="artwork">{% for ref in references %}<figure><a href="{{ref.path}}" target="_blank" class="zoom"><span class="mat"><img src="{{ref.thumb}}" alt="{{ref.label}}" loading="lazy"></span></a><figcaption><a href="{{ref.url}}" target="_blank" rel="noreferrer"><strong>{{ref.label}} ↗</strong></a><small>{{ref.note}}</small></figcaption></figure>{% endfor %}</div>
+<details id="research"><summary>史料、原文与创作推定</summary><article class="essay">{{notes|safe}}</article></details>
+<details id="sources"><summary>影像、声音与授权</summary><article class="essay">{{credits|safe}}</article></details>
+</div></section>
+<section class="wrap" id="files"><div class="intro"><div><div class="rubric">伍　工程</div><h2>留在湖上的回声</h2></div><p>一条完整的镜头时间线，五个角色各有独立骨架。画面、字幕和混音分开保存，方便日后替换旁白与对白。</p></div>
+<div class="packs">{% for name,url,detail in links %}<a href="{{url}}" target="_blank"><span>{{name}}</span><small>{{detail}}</small><i>↗</i></a>{%endfor%}</div>
+<details class="sfx"><summary>混音与五条分轨</summary><div class="soundTable">
+<label>完整混音<audio aria-label="完整混音" preload="none" controls src="master/Huxin_Mix.wav"></audio></label>
+{% for title,src in stems %}<label>{{title}}<audio aria-label="{{title}}" preload="none" controls src="{{src}}"></audio></label>{%endfor%}</div></details>
+</section></main>
+<footer class="colophon dark"><div class="wrap"><h3>上下一白</h3><span>据张岱《陶庵梦忆》卷三　　湖心亭看雪</span><a href="#top">回到卷首 ↑</a></div></footer>
+<dialog id="zoom"><header><span></span><button>收起　×</button></header><img alt="大图"></dialog>
+<script>
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s));
+const shots={{shots|tojson}},cast={{cast|tojson}},stills={{timed|tojson}};
+const cues={{voice|map(attribute="caption")|list|tojson}},clockin={{voice|map(attribute="start")|list|tojson}},clockout={{voice|map(attribute="end")|list|tojson}};
+const el=$('#player'),progress=$('#scrub'),reel=$('#reel'),play=$('#play'),photos=all('.reel button'),chapters=all('.chapter button');
+const pad=n=>String(n).padStart(2,'0'),stamp=t=>pad(Math.floor(t/60))+':'+pad(Math.floor(t%60)),label=(sel,val)=>{$(sel).textContent=val};
+let chosen=-1,role=1,now='',lastCaption='',counter=-1;
+el.addEventListener('error',()=>{if(el.tagName==='VIDEO'){label('#play','打开');play.onclick=()=>window.open(el.src,'_blank')}});
+const noMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function choose(i){
+ if(i===chosen||i<0||i>=shots.length)return;
+ chosen=i;const r=shots[i],button=photos[i];
+ label('#number',pad(r.id)+'　'+r.ch);label('#name',r.shot);label('#action',r.action);label('#line',r.dialogue.join('\n'));
+ label('#lens',r.focal+' mm');label('#aperture',r.stop);label('#duration',r.duration+' 秒');label('#timecode',r.inpoint+' → '+r.outpoint);
+ $('#back').disabled=!i;$('#forward').disabled=i===shots.length-1;$('#stillOpen').href=r.still;
+ photos.forEach((b,j)=>{b.classList.toggle('active',i===j);b.setAttribute('aria-pressed',i===j)});
+ chapters.forEach(b=>{const active=(i>=+b.dataset.shot&&i<=+b.dataset.end);b.classList.toggle('active',active);b.setAttribute('aria-pressed',active)});
+ const pos=button.offsetLeft-reel.offsetLeft;
+ if(pos<reel.scrollLeft||pos+button.offsetWidth>reel.scrollLeft+reel.clientWidth)
+   reel.scrollTo({left:Math.max(0,pos-reel.clientWidth*.36),behavior:noMotion?'instant':'smooth'});
+}
+function tick(t=el.currentTime){
+ let idx=shots.findIndex(x=>x.end>t+.00001);if(idx===-1)idx=shots.length-1;choose(idx);
+ if(Math.floor(t)!==counter){label('#stamp',stamp(t));counter=Math.floor(t)}
+ if(document.activeElement!==progress||!progress.matches(':active'))progress.value=t;
+ if(stills.length){
+  let k=0;while(k+1<stills.length&&stills[k+1].start<=t+.00001)k++;
+  const src=stills[k].url;
+  if(src!==now){$('#still').src=src;$('#still').alt=shots[chosen].shot;now=src}
+  const line=clockin.findIndex((a,i)=>t>=a&&t<clockout[i]+.19);
+  const cap=line>=0?cues[line]:t>=15.04&&t<19.74?'湖心亭看雪':'';
+  if(cap!==lastCaption){label('#sub',cap);lastCaption=cap}
+ }
+}
+function goTime(time){const t=Math.min(180,Math.max(0,time));el.currentTime=t;tick(t)}
+function jump(i){goTime(shots[Math.max(0,Math.min(shots.length-1,i))].t+.002)}
+function toggle(){if(el.paused){if(el.ended)goTime(0);el.play().catch(()=>label('#play','重试'))}else el.pause()}
+function activeLoop(){tick();if(!el.paused)requestAnimationFrame(activeLoop)}
+el.addEventListener('play',()=>{play.textContent='暂停';play.setAttribute('aria-label','暂停');requestAnimationFrame(activeLoop)});
+el.addEventListener('pause',()=>{play.textContent='播放';play.setAttribute('aria-label','播放');tick()});
+el.addEventListener('seeked',()=>tick());el.addEventListener('timeupdate',()=>tick());play.onclick=toggle;$('#scene').onclick=toggle;
+progress.oninput=()=>goTime(+progress.value);
+$('#full').onclick=()=>{if(!document.fullscreenElement)$('#scene').requestFullscreen?.();else document.exitFullscreen()};
+document.addEventListener('fullscreenchange',()=>{if(el.tagName==='VIDEO')el.controls=!!document.fullscreenElement});
+photos.concat(chapters).forEach(b=>b.onclick=()=>{jump(+b.dataset.shot);if(window.innerWidth<1040||$('#scene').getBoundingClientRect().top<0)$('#scene').scrollIntoView({block:'start'})});
+$('#back').onclick=()=>jump(chosen-1);$('#forward').onclick=()=>jump(chosen+1);
+document.addEventListener('keydown',e=>{
+ if($('#zoom').open||e.altKey||e.ctrlKey||e.metaKey||document.activeElement.matches('input,audio,video,summary'))return;
+ const box=$('#reader').getBoundingClientRect();if(box.bottom<100||box.top>window.innerHeight*.5)return;
+ if(e.key==='ArrowLeft'){e.preventDefault();jump(chosen-1)}
+ if(e.key==='ArrowRight'){e.preventDefault();jump(chosen+1)}
+ if(e.code==='Space'&&!document.activeElement.matches('button,a')){e.preventDefault();toggle()}
+});
+function person(i){
+ role=i;const [k,n,r,intro,bio,shot]=cast[i];const scene=shots[shot-1];
+ all('.castNav button').forEach((b,j)=>{b.classList.toggle('active',i===j);b.setAttribute('aria-pressed',i===j)});
+ $('#face').src='art/cast/'+k+'.jpg';$('#face').alt=n+'试装';$('#faceBtn').dataset.zoom='art/cast/'+k+'.png';$('#faceBtn').dataset.caption=n+'　'+r;
+ label('#robe',r);label('#role',n);label('#lead',intro);label('#portrait',bio);label('#roleTitle',pad(shot)+'　'+scene.shot);label('#roleTime',scene.inpoint);label('#seeScene','回到第 '+shot+' 镜 ↑');
+ $('#rolePhoto').src=scene.still;$('#rolePhoto').alt=scene.shot;$('#roleBtn').dataset.zoom=scene.still;$('#roleBtn').dataset.caption=scene.shot;
+}
+all('[data-cast]').forEach(b=>b.onclick=()=>person(+b.dataset.cast));$('#seeScene').onclick=()=>{jump(cast[role][5]-1);$('#scene').scrollIntoView({block:'center'})};
+const modal=$('#zoom');
+all('[data-zoom]').forEach(b=>b.onclick=()=>{modal.querySelector('img').src=b.dataset.zoom;label('#zoom header span',b.dataset.caption||'试装');modal.showModal()});
+$('#zoom header button').onclick=()=>modal.close();modal.onclick=e=>{if(e.target===modal)modal.close()};
+document.addEventListener('play',e=>all('audio,video').forEach(m=>{if(m!==e.target)m.pause()}),true);
+person(1);tick(0);
+</script></body></html>
+

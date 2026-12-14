@@ -1,0 +1,65 @@
+{
+  "tests": [
+    {
+      "lanes": 6,
+      "first": 27,
+      "last": 70,
+      "n": 44,
+      "worker_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "wall_s_per_frame": 4.1412,
+      "worker_s_per_frame": 4.1304,
+      "frames_per_min": 14.49,
+      "util": 100.0,
+      "peak_mem": 33057.0,
+      "watts": 360.16,
+      "peak_temp": 75.0,
+      "valid": true
+    },
+    {
+      "lanes": 8,
+      "first": 137,
+      "last": 180,
+      "n": 44,
+      "worker_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "wall_s_per_frame": 2.8689,
+      "worker_s_per_frame": 2.8576,
+      "frames_per_min": 20.91,
+      "util": 100.0,
+      "peak_mem": 43810.0,
+      "watts": 357.13,
+      "peak_temp": 74.0,
+      "valid": true
+    }
+  ],
+  "decisions": [
+    [
+      1797251587,
+      "assess",
+      33057.0,
+      0.19143439398871528,
+      "starting",
+      8
+    ],
+    [
+      1797251894,
+      "relative speed",
+      1.44435
+    ]
+  ]
+}

@@ -1,0 +1,845 @@
+{
+  "frames": 4320,
+  "unique_uncompressed": 4320,
+  "active_cuts": 37,
+  "darkest": {
+    "frame": 457,
+    "shot": 2,
+    "gray": 14.4167,
+    "sd": 6.1033,
+    "clip_black": 0.04036,
+    "clip_white": 0.0,
+    "mae": 0.21806,
+    "dm": 0.0059,
+    "motion": 0.00884
+  },
+  "brightest": {
+    "frame": 1919,
+    "shot": 9,
+    "gray": 128.2326,
+    "sd": 25.8124,
+    "clip_black": 0.0,
+    "clip_white": 0.0,
+    "mae": 0.05507,
+    "dm": 0.0229,
+    "motion": 1e-05
+  },
+  "lowest_contrast": 4.7447,
+  "alerts": [],
+  "shots": [
+    {
+      "id": 1,
+      "name": "大雪三日",
+      "frames": 306,
+      "luma": [
+        38.2757,
+        74.8661
+      ],
+      "mean_delta": 2.93424,
+      "highest": {
+        "frame": 89,
+        "shot": 1,
+        "gray": 51.3389,
+        "sd": 49.0366,
+        "clip_black": 0.01078,
+        "clip_white": 0.0,
+        "mae": 4.05884,
+        "dm": 1.3273,
+        "motion": 0.22002
+      },
+      "max_exposure_jump": 1.4637
+    },
+    {
+      "id": 2,
+      "name": "声俱绝",
+      "frames": 174,
+      "luma": [
+        14.4167,
+        17.8329
+      ],
+      "mean_delta": 0.46496,
+      "highest": {
+        "frame": 327,
+        "shot": 2,
+        "gray": 15.4312,
+        "sd": 10.7906,
+        "clip_black": 0.04735,
+        "clip_white": 0.0,
+        "mae": 1.86856,
+        "dm": 0.0217,
+        "motion": 0.03586
+      },
+      "max_exposure_jump": 0.5352
+    },
+    {
+      "id": 3,
+      "name": "袖中",
+      "frames": 90,
+      "luma": [
+        37.9619,
+        41.0672
+      ],
+      "mean_delta": 2.64866,
+      "highest": {
+        "frame": 570,
+        "shot": 3,
+        "gray": 37.9619,
+        "sd": 28.8221,
+        "clip_black": 0.00553,
+        "clip_white": 0.0,
+        "mae": 14.90274,
+        "dm": 0.1039,
+        "motion": 0.47718
+      },
+      "max_exposure_jump": 0.1235
+    },
+    {
+      "id": 4,
+      "name": "一小舟",
+      "frames": 123,
+      "luma": [
+        36.575,
+        37.7948
+      ],
+      "mean_delta": 1.78295,
+      "highest": {
+        "frame": 688,
+        "shot": 4,
+        "gray": 37.2892,
+        "sd": 40.8385,
+        "clip_black": 0.00348,
+        "clip_white": 0.0,
+        "mae": 2.05012,
+        "dm": 0.0302,
+        "motion": 0.16041
+      },
+      "max_exposure_jump": 0.0832
+    },
+    {
+      "id": 5,
+      "name": "解缆",
+      "frames": 44,
+      "luma": [
+        41.2402,
+        52.1517
+      ],
+      "mean_delta": 6.60731,
+      "highest": {
+        "frame": 711,
+        "shot": 5,
+        "gray": 41.2402,
+        "sd": 41.4008,
+        "clip_black": 0.00567,
+        "clip_white": 0.0,
+        "mae": 10.14219,
+        "dm": 1.4875,
+        "motion": 0.24149
+      },
+      "max_exposure_jump": 2.2526
+    },
+    {
+      "id": 6,
+      "name": "摇橹",
+      "frames": 47,
+      "luma": [
+        15.6262,
+        18.1023
+      ],
+      "mean_delta": 1.80705,
+      "highest": {
+        "frame": 759,
+        "shot": 6,
+        "gray": 18.1023,
+        "sd": 16.0536,
+        "clip_black": 0.02575,
+        "clip_white": 0.0,
+        "mae": 2.33061,
+        "dm": 0.0232,
+        "motion": 0.17216
+      },
+      "max_exposure_jump": 0.1852
+    },
+    {
+      "id": 7,
+      "name": "拥毳衣炉火",
+      "frames": 113,
+      "luma": [
+        40.1568,
+        51.6786
+      ],
+      "mean_delta": 3.83019,
+      "highest": {
+        "frame": 830,
+        "shot": 7,
+        "gray": 41.7893,
+        "sd": 44.9219,
+        "clip_black": 0.01163,
+        "clip_white": 0.0,
+        "mae": 6.78489,
+        "dm": 0.4596,
+        "motion": 0.26057
+      },
+      "max_exposure_jump": 0.8031
+    },
+    {
+      "id": 8,
+      "name": "独往",
+      "frames": 183,
+      "luma": [
+        42.0148,
+        51.4959
+      ],
+      "mean_delta": 1.51463,
+      "highest": {
+        "frame": 899,
+        "shot": 8,
+        "gray": 42.0691,
+        "sd": 34.2577,
+        "clip_black": 0.02005,
+        "clip_white": 0.0,
+        "mae": 2.85842,
+        "dm": 0.0127,
+        "motion": 0.16739
+      },
+      "max_exposure_jump": 0.2302
+    },
+    {
+      "id": 9,
+      "name": "一痕一点一芥",
+      "frames": 840,
+      "luma": [
+        54.7437,
+        128.2326
+      ],
+      "mean_delta": 1.00883,
+      "highest": {
+        "frame": 1116,
+        "shot": 9,
+        "gray": 61.1974,
+        "sd": 41.9166,
+        "clip_black": 0.0034,
+        "clip_white": 0.0,
+        "mae": 6.32411,
+        "dm": 0.2853,
+        "motion": 0.21703
+      },
+      "max_exposure_jump": 0.5742
+    },
+    {
+      "id": 10,
+      "name": "泊向阶前",
+      "frames": 129,
+      "luma": [
+        24.5503,
+        56.8104
+      ],
+      "mean_delta": 4.28494,
+      "highest": {
+        "frame": 2049,
+        "shot": 10,
+        "gray": 56.7081,
+        "sd": 41.3656,
+        "clip_black": 0.00946,
+        "clip_white": 0.0,
+        "mae": 6.98395,
+        "dm": 0.1023,
+        "motion": 0.25576
+      },
+      "max_exposure_jump": 0.8733
+    },
+    {
+      "id": 11,
+      "name": "系舟",
+      "frames": 58,
+      "luma": [
+        43.099,
+        48.4134
+      ],
+      "mean_delta": 4.92789,
+      "highest": {
+        "frame": 2106,
+        "shot": 11,
+        "gray": 48.2777,
+        "sd": 39.6456,
+        "clip_black": 0.00257,
+        "clip_white": 0.0,
+        "mae": 5.88052,
+        "dm": 0.117,
+        "motion": 0.30642
+      },
+      "max_exposure_jump": 0.2913
+    },
+    {
+      "id": 12,
+      "name": "阶上履痕",
+      "frames": 67,
+      "luma": [
+        49.6432,
+        112.5081
+      ],
+      "mean_delta": 13.1896,
+      "highest": {
+        "frame": 2111,
+        "shot": 12,
+        "gray": 59.894,
+        "sd": 40.9193,
+        "clip_black": 0.0,
+        "clip_white": 0.0,
+        "mae": 22.75776,
+        "dm": 1.55,
+        "motion": 0.65467
+      },
+      "max_exposure_jump": 4.0266
+    },
+    {
+      "id": 13,
+      "name": "亭上有人",
+      "frames": 95,
+      "luma": [
+        38.222,
+        46.432
+      ],
+      "mean_delta": 5.93065,
+      "highest": {
+        "frame": 2240,
+        "shot": 13,
+        "gray": 42.4382,
+        "sd": 20.0205,
+        "clip_black": 0.00031,
+        "clip_white": 0.0,
+        "mae": 20.9748,
+        "dm": 3.9938,
+        "motion": 0.84017
+      },
+      "max_exposure_jump": 4.0614
+    },
+    {
+      "id": 14,
+      "name": "炉正沸",
+      "frames": 81,
+      "luma": [
+        55.0642,
+        56.419
+      ],
+      "mean_delta": 3.29854,
+      "highest": {
+        "frame": 2271,
+        "shot": 14,
+        "gray": 56.2547,
+        "sd": 56.8535,
+        "clip_black": 0.00036,
+        "clip_white": 0.0,
+        "mae": 3.65695,
+        "dm": 0.0595,
+        "motion": 0.19992
+      },
+      "max_exposure_jump": 0.0983
+    },
+    {
+      "id": 15,
+      "name": "对望",
+      "frames": 68,
+      "luma": [
+        44.0774,
+        46.6814
+      ],
+      "mean_delta": 1.45013,
+      "highest": {
+        "frame": 2361,
+        "shot": 15,
+        "gray": 44.3657,
+        "sd": 33.3389,
+        "clip_black": 0.00095,
+        "clip_white": 0.0,
+        "mae": 1.49949,
+        "dm": 0.0313,
+        "motion": 0.10364
+      },
+      "max_exposure_jump": 0.0726
+    },
+    {
+      "id": 16,
+      "name": "湖中焉得",
+      "frames": 82,
+      "luma": [
+        34.9972,
+        35.3525
+      ],
+      "mean_delta": 0.62973,
+      "highest": {
+        "frame": 2500,
+        "shot": 16,
+        "gray": 35.0143,
+        "sd": 28.0615,
+        "clip_black": 0.00055,
+        "clip_white": 0.0,
+        "mae": 1.051,
+        "dm": 0.013,
+        "motion": 0.07392
+      },
+      "max_exposure_jump": 0.0423
+    },
+    {
+      "id": 17,
+      "name": "拉余同饮",
+      "frames": 96,
+      "luma": [
+        39.698,
+        42.0944
+      ],
+      "mean_delta": 1.57299,
+      "highest": {
+        "frame": 2518,
+        "shot": 17,
+        "gray": 42.0159,
+        "sd": 29.7887,
+        "clip_black": 0.00587,
+        "clip_white": 0.0,
+        "mae": 2.2019,
+        "dm": 0.0026,
+        "motion": 0.11919
+      },
+      "max_exposure_jump": 0.117
+    },
+    {
+      "id": 18,
+      "name": "让席",
+      "frames": 72,
+      "luma": [
+        42.3248,
+        44.9178
+      ],
+      "mean_delta": 4.90684,
+      "highest": {
+        "frame": 2627,
+        "shot": 18,
+        "gray": 44.8417,
+        "sd": 31.9831,
+        "clip_black": 0.00128,
+        "clip_white": 0.0,
+        "mae": 5.47454,
+        "dm": 0.0761,
+        "motion": 0.28438
+      },
+      "max_exposure_jump": 0.176
+    },
+    {
+      "id": 19,
+      "name": "其一 · 接杯",
+      "frames": 74,
+      "luma": [
+        64.7095,
+        73.2938
+      ],
+      "mean_delta": 8.95422,
+      "highest": {
+        "frame": 2676,
+        "shot": 19,
+        "gray": 70.9114,
+        "sd": 65.4518,
+        "clip_black": 0.00367,
+        "clip_white": 0.0,
+        "mae": 18.87183,
+        "dm": 0.1588,
+        "motion": 0.43503
+      },
+      "max_exposure_jump": 1.7183
+    },
+    {
+      "id": 20,
+      "name": "盛情",
+      "frames": 123,
+      "luma": [
+        37.5905,
+        45.543
+      ],
+      "mean_delta": 3.04594,
+      "highest": {
+        "frame": 2846,
+        "shot": 20,
+        "gray": 44.8494,
+        "sd": 42.0804,
+        "clip_black": 0.00016,
+        "clip_white": 0.0,
+        "mae": 8.06629,
+        "dm": 0.1323,
+        "motion": 0.21634
+      },
+      "max_exposure_jump": 1.4726
+    },
+    {
+      "id": 21,
+      "name": "其二 · 再斟",
+      "frames": 69,
+      "luma": [
+        55.863,
+        57.2128
+      ],
+      "mean_delta": 3.18658,
+      "highest": {
+        "frame": 2930,
+        "shot": 21,
+        "gray": 55.863,
+        "sd": 47.0139,
+        "clip_black": 0.00096,
+        "clip_white": 0.0,
+        "mae": 6.26012,
+        "dm": 0.0063,
+        "motion": 0.22065
+      },
+      "max_exposure_jump": 0.3261
+    },
+    {
+      "id": 22,
+      "name": "望雪",
+      "frames": 72,
+      "luma": [
+        45.9783,
+        46.4186
+      ],
+      "mean_delta": 1.04587,
+      "highest": {
+        "frame": 2958,
+        "shot": 22,
+        "gray": 46.1771,
+        "sd": 32.5747,
+        "clip_black": 0.00215,
+        "clip_white": 0.0,
+        "mae": 1.50867,
+        "dm": 0.0136,
+        "motion": 0.0774
+      },
+      "max_exposure_jump": 0.0578
+    },
+    {
+      "id": 23,
+      "name": "会意",
+      "frames": 75,
+      "luma": [
+        29.59,
+        35.7954
+      ],
+      "mean_delta": 3.66997,
+      "highest": {
+        "frame": 3062,
+        "shot": 23,
+        "gray": 35.1452,
+        "sd": 34.321,
+        "clip_black": 0.00784,
+        "clip_white": 0.0,
+        "mae": 8.39943,
+        "dm": 0.0614,
+        "motion": 0.26008
+      },
+      "max_exposure_jump": 1.3119
+    },
+    {
+      "id": 24,
+      "name": "其三 · 酒线",
+      "frames": 66,
+      "luma": [
+        59.4112,
+        89.7673
+      ],
+      "mean_delta": 6.82789,
+      "highest": {
+        "frame": 3147,
+        "shot": 24,
+        "gray": 70.6761,
+        "sd": 61.9564,
+        "clip_black": 0.01079,
+        "clip_white": 0.0,
+        "mae": 20.67378,
+        "dm": 2.8702,
+        "motion": 0.50415
+      },
+      "max_exposure_jump": 2.8702
+    },
+    {
+      "id": 25,
+      "name": "强饮",
+      "frames": 114,
+      "luma": [
+        44.8772,
+        51.5681
+      ],
+      "mean_delta": 3.44707,
+      "highest": {
+        "frame": 3261,
+        "shot": 25,
+        "gray": 50.7458,
+        "sd": 50.4414,
+        "clip_black": 0.00094,
+        "clip_white": 0.0,
+        "mae": 10.57567,
+        "dm": 1.7718,
+        "motion": 0.28923
+      },
+      "max_exposure_jump": 1.7718
+    },
+    {
+      "id": 26,
+      "name": "置杯",
+      "frames": 62,
+      "luma": [
+        31.9218,
+        43.651
+      ],
+      "mean_delta": 6.63572,
+      "highest": {
+        "frame": 3270,
+        "shot": 26,
+        "gray": 43.5869,
+        "sd": 41.0657,
+        "clip_black": 0.01342,
+        "clip_white": 0.0,
+        "mae": 12.17443,
+        "dm": 0.0641,
+        "motion": 0.33894
+      },
+      "max_exposure_jump": 2.2254
+    },
+    {
+      "id": 27,
+      "name": "客此",
+      "frames": 102,
+      "luma": [
+        40.7856,
+        42.1709
+      ],
+      "mean_delta": 2.16506,
+      "highest": {
+        "frame": 3386,
+        "shot": 27,
+        "gray": 41.584,
+        "sd": 33.3884,
+        "clip_black": 0.00206,
+        "clip_white": 0.0,
+        "mae": 2.44776,
+        "dm": 0.0248,
+        "motion": 0.15076
+      },
+      "max_exposure_jump": 0.0657
+    },
+    {
+      "id": 28,
+      "name": "一揖",
+      "frames": 127,
+      "luma": [
+        39.627,
+        43.6821
+      ],
+      "mean_delta": 2.73745,
+      "highest": {
+        "frame": 3552,
+        "shot": 28,
+        "gray": 43.6821,
+        "sd": 36.2498,
+        "clip_black": 0.00458,
+        "clip_white": 0.0,
+        "mae": 10.14934,
+        "dm": 0.9936,
+        "motion": 0.3311
+      },
+      "max_exposure_jump": 0.9936
+    },
+    {
+      "id": 29,
+      "name": "下船",
+      "frames": 96,
+      "luma": [
+        49.3187,
+        54.0772
+      ],
+      "mean_delta": 8.26288,
+      "highest": {
+        "frame": 3648,
+        "shot": 29,
+        "gray": 53.8583,
+        "sd": 39.5101,
+        "clip_black": 0.00394,
+        "clip_white": 0.0,
+        "mae": 8.60722,
+        "dm": 0.0184,
+        "motion": 0.40152
+      },
+      "max_exposure_jump": 0.2396
+    },
+    {
+      "id": 30,
+      "name": "相扶",
+      "frames": 35,
+      "luma": [
+        45.0812,
+        49.6449
+      ],
+      "mean_delta": 7.06099,
+      "highest": {
+        "frame": 3650,
+        "shot": 30,
+        "gray": 49.5624,
+        "sd": 40.3942,
+        "clip_black": 0.0068,
+        "clip_white": 0.0,
+        "mae": 8.93298,
+        "dm": 0.0825,
+        "motion": 0.41961
+      },
+      "max_exposure_jump": 0.3461
+    },
+    {
+      "id": 31,
+      "name": "回缆",
+      "frames": 23,
+      "luma": [
+        57.5686,
+        67.9116
+      ],
+      "mean_delta": 9.06779,
+      "highest": {
+        "frame": 3691,
+        "shot": 31,
+        "gray": 65.0994,
+        "sd": 55.0957,
+        "clip_black": 0.004,
+        "clip_white": 0.0,
+        "mae": 14.35401,
+        "dm": 2.5373,
+        "motion": 0.53619
+      },
+      "max_exposure_jump": 2.5373
+    },
+    {
+      "id": 32,
+      "name": "离岸",
+      "frames": 32,
+      "luma": [
+        21.3393,
+        22.1121
+      ],
+      "mean_delta": 0.92143,
+      "highest": {
+        "frame": 3738,
+        "shot": 32,
+        "gray": 21.3393,
+        "sd": 4.7826,
+        "clip_black": 0.00192,
+        "clip_white": 0.0,
+        "mae": 1.32201,
+        "dm": 0.0393,
+        "motion": 0.09328
+      },
+      "max_exposure_jump": 0.0523
+    },
+    {
+      "id": 33,
+      "name": "回望",
+      "frames": 122,
+      "luma": [
+        30.663,
+        55.2826
+      ],
+      "mean_delta": 5.47776,
+      "highest": {
+        "frame": 3784,
+        "shot": 33,
+        "gray": 53.6388,
+        "sd": 45.0674,
+        "clip_black": 0.01057,
+        "clip_white": 0.0,
+        "mae": 8.1679,
+        "dm": 0.5714,
+        "motion": 0.30616
+      },
+      "max_exposure_jump": 0.5966
+    },
+    {
+      "id": 34,
+      "name": "痴人",
+      "frames": 127,
+      "luma": [
+        42.9256,
+        53.3094
+      ],
+      "mean_delta": 1.55612,
+      "highest": {
+        "frame": 3889,
+        "shot": 34,
+        "gray": 47.9923,
+        "sd": 23.4282,
+        "clip_black": 1e-05,
+        "clip_white": 0.0,
+        "mae": 2.14075,
+        "dm": 0.1335,
+        "motion": 0.12975
+      },
+      "max_exposure_jump": 0.2877
+    },
+    {
+      "id": 35,
+      "name": "无言",
+      "frames": 100,
+      "luma": [
+        65.4423,
+        68.8726
+      ],
+      "mean_delta": 1.40706,
+      "highest": {
+        "frame": 4087,
+        "shot": 35,
+        "gray": 68.8393,
+        "sd": 29.3764,
+        "clip_black": 0.00063,
+        "clip_white": 0.0,
+        "mae": 2.5762,
+        "dm": 0.0129,
+        "motion": 0.14764
+      },
+      "max_exposure_jump": 0.1127
+    },
+    {
+      "id": 36,
+      "name": "灯影",
+      "frames": 89,
+      "luma": [
+        38.0737,
+        60.2101
+      ],
+      "mean_delta": 4.21376,
+      "highest": {
+        "frame": 4089,
+        "shot": 36,
+        "gray": 38.4331,
+        "sd": 28.6419,
+        "clip_black": 0.00357,
+        "clip_white": 0.0,
+        "mae": 5.13839,
+        "dm": 0.3594,
+        "motion": 0.26616
+      },
+      "max_exposure_jump": 0.4288
+    },
+    {
+      "id": 37,
+      "name": "又归于寂静",
+      "frames": 144,
+      "luma": [
+        25.121,
+        31.8374
+      ],
+      "mean_delta": 8.97899,
+      "highest": {
+        "frame": 4305,
+        "shot": 37,
+        "gray": 31.2484,
+        "sd": 17.7075,
+        "clip_black": 0.0,
+        "clip_white": 0.0,
+        "mae": 11.17226,
+        "dm": 0.1704,
+        "motion": 0.64188
+      },
+      "max_exposure_jump": 0.2787
+    }
+  ]
+}

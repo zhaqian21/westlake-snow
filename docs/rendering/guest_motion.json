@@ -1,0 +1,18 @@
+{
+  "negative": "4f51426ad4ffbaa8fbf10b4157b3a8d31a8ebfc25a10f3cbedf974701cc08dc5",
+  "reel": "7332a69f99aa53914bd4351995223efb541e45c7b67208f46abace7785edacbb",
+  "voice": "echo3",
+  "first": 2419,
+  "last": 2500,
+  "n": 82,
+  "upper_lip_strands": 1720,
+  "roi": [
+    1480,
+    958,
+    890,
+    464
+  ],
+  "max_delta": 6.19889,
+  "worst": 2500,
+  "mean_delta": 2.82287
+}

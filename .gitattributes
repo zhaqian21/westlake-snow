@@ -3,3 +3,8 @@
 *.png binary
 *.jpeg binary
 *.sh text eol=lf
+# Preserve the archived byte sequences for verified workspace overlays.
+huxin/**/*.json -text
+*.ass -text
+*.srt -text
+*.j2 -text

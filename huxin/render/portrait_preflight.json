@@ -1,0 +1,3512 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-14T14:07:00.794866+00:00",
+  "source": "Portrait.blend",
+  "sha256": "4f51426ad4ffbaa8fbf10b4157b3a8d31a8ebfc25a10f3cbedf974701cc08dc5",
+  "blender": "4.5.6 LTS",
+  "checks": [
+    {
+      "name": "sequence",
+      "status": "PASS",
+      "result": [
+        1,
+        4320,
+        24,
+        1.0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "name": "shot boundaries",
+      "status": "PASS",
+      "result": [
+        1,
+        307,
+        481,
+        571,
+        694,
+        738,
+        785,
+        898,
+        1081,
+        1921,
+        2050,
+        2108,
+        2175,
+        2270,
+        2351,
+        2419,
+        2501,
+        2597,
+        2669,
+        2743,
+        2866,
+        2935,
+        3007,
+        3082,
+        3148,
+        3262,
+        3324,
+        3426,
+        3553,
+        3649,
+        3684,
+        3707,
+        3739,
+        3861,
+        3988,
+        4088,
+        4177
+      ]
+    },
+    {
+      "name": "distinct cameras",
+      "status": "PASS",
+      "result": 37
+    },
+    {
+      "name": "packed images",
+      "status": "PASS",
+      "result": {
+        "count": 60,
+        "missing": [],
+        "packed_bytes": 116759238
+      }
+    },
+    {
+      "name": "external dependencies",
+      "status": "PASS",
+      "result": {
+        "libraries": [],
+        "cache_files": [],
+        "external_paths": [
+          "//..\\..\\..\\..\\delivery\\WestLake.blend",
+          "//..\\..\\..\\..\\delivery\\WestLake.blend",
+          "//..\\..\\..\\..\\delivery\\WestLake.blend",
+          "//..\\..\\..\\..\\delivery\\WestLake.blend",
+          "//..\\..\\..\\..\\delivery\\WestLake.blend",
+          "//..\\..\\..\\..\\delivery\\WestLake.blend",
+          "//..\\..\\..\\..\\delivery\\WestLake.blend",
+          "//..\\..\\..\\..\\delivery\\WestLake.blend",
+          "//..\\..\\..\\..\\delivery\\WestLake.blend",
+          "//..\\picture\\wave_cache\\"
+        ]
+      }
+    },
+    {
+      "name": "five performers",
+      "status": "PASS",
+      "result": {
+        "余 • 表演控制": 51,
+        "客一 · 赭 • 表演控制": 51,
+        "客二 · 松 • 表演控制": 51,
+        "童子 • 表演控制": 51,
+        "舟子 • 表演控制": 51
+      }
+    },
+    {
+      "name": "three cups",
+      "status": "PASS",
+      "result": [
+        {
+          "满杯帧": 2731,
+          "举饮帧": 2803,
+          "见底帧": 2826
+        },
+        {
+          "满杯帧": 2927,
+          "举饮帧": 3025,
+          "见底帧": 3046
+        },
+        {
+          "满杯帧": 3139,
+          "举饮帧": 3202,
+          "见底帧": 3235
+        }
+      ]
+    },
+    {
+      "name": "animation curves",
+      "status": "PASS",
+      "result": {
+        "fcurves": 5001,
+        "keyframes": 220543,
+        "invalid": [],
+        "nonfinite": []
+      }
+    },
+    {
+      "name": "camera rotation channels",
+      "status": "PASS",
+      "result": []
+    },
+    {
+      "name": "mesh data",
+      "status": "PASS",
+      "result": {
+        "unique_base_vertices": 2738339,
+        "unique_base_edges": 5119347,
+        "unique_base_faces": 2496299,
+        "changed_on_copy": []
+      }
+    },
+    {
+      "name": "material assignments",
+      "status": "PASS",
+      "result": []
+    },
+    {
+      "name": "image nodes",
+      "status": "PASS",
+      "result": []
+    },
+    {
+      "name": "camera cuts, focus and rig poses",
+      "status": "PASS",
+      "result": {
+        "frame_count": 128,
+        "errors": []
+      }
+    },
+    {
+      "name": "prop visibility by action slot",
+      "status": "PASS",
+      "result": {
+        "errors": [],
+        "keys": {
+          "回缆 • 木埠": [
+            [
+              1,
+              true
+            ],
+            [
+              481,
+              false
+            ],
+            [
+              758,
+              true
+            ]
+          ],
+          "回缆 • 石埠": [
+            [
+              1,
+              true
+            ],
+            [
+              2141,
+              false
+            ],
+            [
+              3746,
+              true
+            ]
+          ],
+          "搓麻 • 绳套": [
+            [
+              1,
+              true
+            ],
+            [
+              481,
+              false
+            ],
+            [
+              758,
+              true
+            ]
+          ],
+          "搓麻 • 绳套.001": [
+            [
+              1,
+              true
+            ],
+            [
+              2141,
+              false
+            ],
+            [
+              3746,
+              true
+            ]
+          ],
+          "杯中酒 • 第1白": [
+            [
+              1,
+              true
+            ],
+            [
+              2696,
+              false
+            ],
+            [
+              2826,
+              true
+            ]
+          ],
+          "杯中酒 • 第2白": [
+            [
+              1,
+              true
+            ],
+            [
+              2891,
+              false
+            ],
+            [
+              3046,
+              true
+            ]
+          ],
+          "杯中酒 • 第3白": [
+            [
+              1,
+              true
+            ],
+            [
+              3107,
+              false
+            ],
+            [
+              3235,
+              true
+            ]
+          ],
+          "酒线 • 1": [
+            [
+              1,
+              true
+            ],
+            [
+              2695,
+              false
+            ],
+            [
+              2733,
+              true
+            ]
+          ],
+          "酒线 • 2": [
+            [
+              1,
+              true
+            ],
+            [
+              2890,
+              false
+            ],
+            [
+              2929,
+              true
+            ]
+          ],
+          "酒线 • 3": [
+            [
+              1,
+              true
+            ],
+            [
+              3105,
+              false
+            ],
+            [
+              3142,
+              true
+            ]
+          ],
+          "酒面": [
+            [
+              1,
+              false
+            ],
+            [
+              2489,
+              true
+            ],
+            [
+              2812,
+              false
+            ],
+            [
+              3106,
+              true
+            ]
+          ],
+          "酒面.001": [
+            [
+              1,
+              true
+            ],
+            [
+              2683,
+              true
+            ],
+            [
+              3292,
+              true
+            ]
+          ],
+          "酒面.002": [
+            [
+              1,
+              true
+            ],
+            [
+              2489,
+              false
+            ],
+            [
+              2812,
+              true
+            ],
+            [
+              3106,
+              false
+            ]
+          ],
+          "酒面.003": [
+            [
+              1,
+              false
+            ],
+            [
+              2489,
+              true
+            ],
+            [
+              2812,
+              false
+            ],
+            [
+              3106,
+              true
+            ]
+          ],
+          "酒面.004": [
+            [
+              1,
+              true
+            ],
+            [
+              2489,
+              false
+            ],
+            [
+              2812,
+              true
+            ],
+            [
+              3106,
+              false
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "not_evaluated": [
+    "Exhaustive interpenetration, dynamic surface flicker and artistic approval are separate visual reviews."
+  ],
+  "intentional_exceptions": [
+    "Open surfaces for hair, fabric, frozen residue and cutouts. Water, mist, rope and cloth are shaped or procedurally animated for the recorded camera angles."
+  ],
+  "images": [
+    {
+      "name": "Boat_wake.png",
+      "bytes": 3949224,
+      "filename": "Boat_wake.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "brown_eye.png",
+      "bytes": 610817,
+      "filename": "brown_eye.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "concrete_block_wall_02_diff.jpg",
+      "bytes": 3204559,
+      "filename": "concrete_block_wall_02_diff.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "concrete_block_wall_02_disp.jpg",
+      "bytes": 708108,
+      "filename": "concrete_block_wall_02_disp.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "concrete_block_wall_02_rough.jpg",
+      "bytes": 1631178,
+      "filename": "concrete_block_wall_02_rough.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "eyebrow001.png",
+      "bytes": 89619,
+      "filename": "eyebrow001.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "eyebrow002.png",
+      "bytes": 96277,
+      "filename": "eyebrow002.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "eyebrow005.png",
+      "bytes": 75733,
+      "filename": "eyebrow005.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "eyebrow007.png",
+      "bytes": 18685,
+      "filename": "eyebrow007.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "eyebrow008.png",
+      "bytes": 100364,
+      "filename": "eyebrow008.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "eyelashes01.png",
+      "bytes": 91600,
+      "filename": "eyelashes01.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "japanese_stone_wall_diff.jpg",
+      "bytes": 4623186,
+      "filename": "japanese_stone_wall_diff.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "japanese_stone_wall_disp.jpg",
+      "bytes": 859281,
+      "filename": "japanese_stone_wall_disp.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "japanese_stone_wall_rough.jpg",
+      "bytes": 2607278,
+      "filename": "japanese_stone_wall_rough.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "lacquered_cherry_wood_diff.jpg",
+      "bytes": 2694321,
+      "filename": "lacquered_cherry_wood_diff.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "lacquered_cherry_wood_disp.jpg",
+      "bytes": 781147,
+      "filename": "lacquered_cherry_wood_disp.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "lacquered_cherry_wood_rough.jpg",
+      "bytes": 2589669,
+      "filename": "lacquered_cherry_wood_rough.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "Light_air.png",
+      "bytes": 4456714,
+      "filename": "Light_air.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "middleage.png",
+      "bytes": 3730636,
+      "filename": "middleage.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "oak_veneer_01_diff.jpg",
+      "bytes": 2831117,
+      "filename": "oak_veneer_01_diff.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "oak_veneer_01_disp.jpg",
+      "bytes": 72499,
+      "filename": "oak_veneer_01_disp.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "oak_veneer_01_rough.jpg",
+      "bytes": 3968436,
+      "filename": "oak_veneer_01_rough.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "old.png",
+      "bytes": 4485072,
+      "filename": "old.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "poly_wool_herringbone_diff.jpg",
+      "bytes": 3650614,
+      "filename": "poly_wool_herringbone_diff.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "poly_wool_herringbone_disp.jpg",
+      "bytes": 2870580,
+      "filename": "poly_wool_herringbone_disp.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "poly_wool_herringbone_rough.jpg",
+      "bytes": 3674893,
+      "filename": "poly_wool_herringbone_rough.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "quatrefoil_jacquard_fabric_diff.jpg",
+      "bytes": 2631567,
+      "filename": "quatrefoil_jacquard_fabric_diff.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "quatrefoil_jacquard_fabric_disp.jpg",
+      "bytes": 2666457,
+      "filename": "quatrefoil_jacquard_fabric_disp.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "quatrefoil_jacquard_fabric_rough.jpg",
+      "bytes": 4001315,
+      "filename": "quatrefoil_jacquard_fabric_rough.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "rough_wood_diff.jpg",
+      "bytes": 2223327,
+      "filename": "rough_wood_diff.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "rough_wood_disp.jpg",
+      "bytes": 418227,
+      "filename": "rough_wood_disp.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "rough_wood_rough.jpg",
+      "bytes": 810338,
+      "filename": "rough_wood_rough.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "rusty_metal_03_diff.jpg",
+      "bytes": 2860689,
+      "filename": "rusty_metal_03_diff.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "rusty_metal_03_disp.jpg",
+      "bytes": 1063764,
+      "filename": "rusty_metal_03_disp.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "rusty_metal_03_rough.jpg",
+      "bytes": 1548838,
+      "filename": "rusty_metal_03_rough.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "snow_02_diff.jpg",
+      "bytes": 1314409,
+      "filename": "snow_02_diff.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "snow_02_diff.jpg.001",
+      "bytes": 1314409,
+      "filename": "snow_02_diff.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "snow_02_disp.jpg",
+      "bytes": 432399,
+      "filename": "snow_02_disp.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "snow_02_disp.jpg.001",
+      "bytes": 432399,
+      "filename": "snow_02_disp.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "snow_02_rough.jpg",
+      "bytes": 628467,
+      "filename": "snow_02_rough.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "stone_block_wall_diff.jpg",
+      "bytes": 2609095,
+      "filename": "stone_block_wall_diff.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "stone_block_wall_disp.jpg",
+      "bytes": 1262588,
+      "filename": "stone_block_wall_disp.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "stone_block_wall_rough.jpg",
+      "bytes": 1898627,
+      "filename": "stone_block_wall_rough.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "stone_wall_05_diff.jpg",
+      "bytes": 3504038,
+      "filename": "stone_wall_05_diff.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "stone_wall_05_disp.jpg",
+      "bytes": 766631,
+      "filename": "stone_wall_05_disp.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "stone_wall_05_rough.jpg",
+      "bytes": 1122076,
+      "filename": "stone_wall_05_rough.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "teeth.png",
+      "bytes": 1799930,
+      "filename": "teeth.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "weathered_brown_planks_diff.jpg",
+      "bytes": 911358,
+      "filename": "weathered_brown_planks_diff.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "weathered_brown_planks_disp.jpg",
+      "bytes": 374197,
+      "filename": "weathered_brown_planks_disp.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "weathered_brown_planks_rough.jpg",
+      "bytes": 944154,
+      "filename": "weathered_brown_planks_rough.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "wool_boucle_diff.jpg",
+      "bytes": 4608820,
+      "filename": "wool_boucle_diff.jpg",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "wool_boucle_disp.jpg",
+      "bytes": 2369362,
+      "filename": "wool_boucle_disp.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "wool_boucle_rough.jpg",
+      "bytes": 5122703,
+      "filename": "wool_boucle_rough.jpg",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "young.png",
+      "bytes": 3593099,
+      "filename": "young.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "表情纹理 • 余",
+      "bytes": 1771913,
+      "filename": "textures",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "表情纹理 • 客一 · 赭",
+      "bytes": 1786176,
+      "filename": "textures",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "表情纹理 • 客二 · 松",
+      "bytes": 1767692,
+      "filename": "textures",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "表情纹理 • 童子",
+      "bytes": 1776997,
+      "filename": "textures",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "表情纹理 • 舟子",
+      "bytes": 1787645,
+      "filename": "textures",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "青花釉下 • 纹样",
+      "bytes": 163925,
+      "filename": "textures",
+      "colorspace": "Non-Color"
+    }
+  ],
+  "stats": {
+    "objects": 1814,
+    "meshes": 886,
+    "curves": 262,
+    "actions": 799,
+    "shape_keys": 70,
+    "materials": 134,
+    "lights": 31,
+    "world": "初更  |  云中雪光",
+    "render": "CYCLES",
+    "samples": 64,
+    "threshold": 0.021,
+    "motion_blur": false,
+    "exposure": 0.86,
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "unit": "METRIC",
+    "unit_scale": 1.0
+  },
+  "collections": {
+    "00  |  分镜   •   摄影机": 37,
+    "01  |  湖山霁雪   •   实景投影": 77,
+    "02  |  夜水   •   风场与船迹": 3,
+    "03  |  白堤   •   Causeway": 12,
+    "03  |  雪光": 1,
+    "04  |  场记": 0,
+    "04  |  宝石山   •   Copernicus DSM": 1,
+    "05  |  北山街   •   West Lake Heritage": 26,
+    "08  |  雪林   •   Winter botany": 10,
+    "10  |  十锦塘   •   水埠": 161,
+    "11  |  一芥   •   木舟": 410,
+    "12  |  清喜阁   •   湖上": 406,
+    "13  |  走位   •   舟与岸": 1,
+    "14  |  人物   •   表演": 127,
+    "15  |  借雪与炉火  •  摄影灯": 20,
+    "树种 | ash": 4,
+    "树种 | far": 11,
+    "树种 | fir": 5,
+    "树种 | near": 8,
+    "树种 | willow": 4,
+    "演员  |  余": 112,
+    "演员  |  客一 · 赭": 119,
+    "演员  |  客二 · 松": 95,
+    "演员  |  童子": 66,
+    "演员  |  舟子": 98
+  },
+  "lights": [
+    {
+      "name": "反光 • 眼光",
+      "type": "AREA",
+      "power_at_first_frame": 1.91,
+      "color_linear": [
+        1.0,
+        0.60383,
+        0.30947
+      ],
+      "parent": "相逢 • 毡心"
+    },
+    {
+      "name": "岸 • 雪返",
+      "type": "AREA",
+      "power_at_first_frame": 48.0,
+      "color_linear": [
+        0.42869,
+        0.64448,
+        0.8388
+      ],
+      "parent": "临湖 • 住处"
+    },
+    {
+      "name": "廊 • 雪面反照",
+      "type": "AREA",
+      "power_at_first_frame": 28.4,
+      "color_linear": [
+        0.41789,
+        0.5972,
+        0.82279
+      ],
+      "parent": "相逢 • 毡心"
+    },
+    {
+      "name": "微光 • 相扶",
+      "type": "AREA",
+      "power_at_first_frame": 6.76,
+      "color_linear": [
+        0.45641,
+        0.6105,
+        0.86316
+      ],
+      "parent": "吃水 • 船体"
+    },
+    {
+      "name": "来客 • 眼底余光",
+      "type": "AREA",
+      "power_at_first_frame": 4.07,
+      "color_linear": [
+        0.45641,
+        0.57758,
+        0.76815
+      ],
+      "parent": "吃水 • 船体"
+    },
+    {
+      "name": "来客 • 银边",
+      "type": "AREA",
+      "power_at_first_frame": 25.5,
+      "color_linear": [
+        0.55834,
+        0.66539,
+        0.77582
+      ],
+      "parent": "相逢 • 毡心"
+    },
+    {
+      "name": "橹 • 受光",
+      "type": "AREA",
+      "power_at_first_frame": 7.75,
+      "color_linear": [
+        0.51492,
+        0.67244,
+        0.77582
+      ],
+      "parent": "吃水 • 船体"
+    },
+    {
+      "name": "檐 • 金漆折返",
+      "type": "AREA",
+      "power_at_first_frame": 13.0,
+      "color_linear": [
+        0.98225,
+        0.45641,
+        0.16513
+      ],
+      "parent": "相逢 • 毡心"
+    },
+    {
+      "name": "灯 • 左侧纸光",
+      "type": "AREA",
+      "power_at_first_frame": 13.62,
+      "color_linear": [
+        1.0,
+        0.54572,
+        0.2384
+      ],
+      "parent": "相逢 • 毡心"
+    },
+    {
+      "name": "灯晕 • 暖纸",
+      "type": "POINT",
+      "power_at_first_frame": 4.0151,
+      "color_linear": [
+        1.0,
+        0.47353,
+        0.12744
+      ],
+      "parent": "笼灯 • 竹骨"
+    },
+    {
+      "name": "灯晕 • 暖纸.001",
+      "type": "POINT",
+      "power_at_first_frame": 4.0151,
+      "color_linear": [
+        1.0,
+        0.47353,
+        0.12744
+      ],
+      "parent": "笼灯 • 竹骨"
+    },
+    {
+      "name": "灯晕 • 暖纸.002",
+      "type": "POINT",
+      "power_at_first_frame": 3.4722,
+      "color_linear": [
+        1.0,
+        0.47353,
+        0.12744
+      ],
+      "parent": "笼灯 • 竹骨.001"
+    },
+    {
+      "name": "灯晕 • 暖纸.003",
+      "type": "POINT",
+      "power_at_first_frame": 3.4722,
+      "color_linear": [
+        1.0,
+        0.47353,
+        0.12744
+      ],
+      "parent": "笼灯 • 竹骨.001"
+    },
+    {
+      "name": "灯晕 • 暖纸.004",
+      "type": "POINT",
+      "power_at_first_frame": 1.9317,
+      "color_linear": [
+        1.0,
+        0.47353,
+        0.12744
+      ],
+      "parent": "笼灯 • 竹骨.002"
+    },
+    {
+      "name": "灯晕 • 暖纸.005",
+      "type": "POINT",
+      "power_at_first_frame": 1.9317,
+      "color_linear": [
+        1.0,
+        0.47353,
+        0.12744
+      ],
+      "parent": "笼灯 • 竹骨.002"
+    },
+    {
+      "name": "灯晕 • 暖纸.006",
+      "type": "POINT",
+      "power_at_first_frame": 1.9317,
+      "color_linear": [
+        1.0,
+        0.47353,
+        0.12744
+      ],
+      "parent": "笼灯 • 竹骨.003"
+    },
+    {
+      "name": "灯晕 • 暖纸.007",
+      "type": "POINT",
+      "power_at_first_frame": 1.9317,
+      "color_linear": [
+        1.0,
+        0.47353,
+        0.12744
+      ],
+      "parent": "笼灯 • 竹骨.003"
+    },
+    {
+      "name": "炉 • 近地反照",
+      "type": "AREA",
+      "power_at_first_frame": 3.1,
+      "color_linear": [
+        1.0,
+        0.55201,
+        0.24228
+      ],
+      "parent": "相逢 • 毡心"
+    },
+    {
+      "name": "炭火 • 照袖",
+      "type": "POINT",
+      "power_at_first_frame": 3.0975,
+      "color_linear": [
+        1.0,
+        0.16513,
+        0.02624
+      ],
+      "parent": "暖手 • 舟炉"
+    },
+    {
+      "name": "炭火 • 照袖.001",
+      "type": "POINT",
+      "power_at_first_frame": 1.9214,
+      "color_linear": [
+        1.0,
+        0.16513,
+        0.02624
+      ],
+      "parent": "温酒 • 亭炉"
+    },
+    {
+      "name": "疏影 • 轮廓",
+      "type": "AREA",
+      "power_at_first_frame": 85.8,
+      "color_linear": [
+        0.45079,
+        0.65837,
+        1.0
+      ],
+      "parent": "相逢 • 毡心"
+    },
+    {
+      "name": "石栏 • 掠光",
+      "type": "AREA",
+      "power_at_first_frame": 186.0,
+      "color_linear": [
+        0.63076,
+        0.76052,
+        0.93869
+      ],
+      "parent": "亭 • 露台原点"
+    },
+    {
+      "name": "窗 • 背光",
+      "type": "AREA",
+      "power_at_first_frame": 12.0,
+      "color_linear": [
+        1.0,
+        0.62396,
+        0.30054
+      ],
+      "parent": "相逢 • 毡心"
+    },
+    {
+      "name": "舟尾 • 水光",
+      "type": "AREA",
+      "power_at_first_frame": 5.1,
+      "color_linear": [
+        0.73791,
+        0.83077,
+        0.93869
+      ],
+      "parent": "吃水 • 船体"
+    },
+    {
+      "name": "舟炉 • 袖面回辉",
+      "type": "AREA",
+      "power_at_first_frame": 1.65,
+      "color_linear": [
+        1.0,
+        0.34191,
+        0.12214
+      ],
+      "parent": "吃水 • 船体"
+    },
+    {
+      "name": "船头 • 雪天侧照",
+      "type": "AREA",
+      "power_at_first_frame": 21.9,
+      "color_linear": [
+        0.53328,
+        0.7011,
+        1.0
+      ],
+      "parent": "吃水 • 船体"
+    },
+    {
+      "name": "门 • 余光",
+      "type": "AREA",
+      "power_at_first_frame": 29.8,
+      "color_linear": [
+        1.0,
+        0.521,
+        0.23455
+      ],
+      "parent": "临湖 • 住处"
+    },
+    {
+      "name": "阶下 • 残雪",
+      "type": "AREA",
+      "power_at_first_frame": 8.3,
+      "color_linear": [
+        0.6105,
+        0.75294,
+        0.89627
+      ],
+      "parent": "亭 • 露台原点"
+    },
+    {
+      "name": "霜光 • 云隙",
+      "type": "SUN",
+      "power_at_first_frame": 0.45,
+      "color_linear": [
+        0.51492,
+        0.63076,
+        0.73791
+      ],
+      "parent": null
+    },
+    {
+      "name": "顶 • 栏外银光",
+      "type": "AREA",
+      "power_at_first_frame": 115.0,
+      "color_linear": [
+        0.57112,
+        0.7454,
+        1.0
+      ],
+      "parent": "相逢 • 毡心"
+    },
+    {
+      "name": "风口 • 一线冷光",
+      "type": "AREA",
+      "power_at_first_frame": 18.5,
+      "color_linear": [
+        0.29614,
+        0.47932,
+        0.73791
+      ],
+      "parent": "吃水 • 船体"
+    }
+  ],
+  "liquids": [
+    {
+      "满杯帧": 2731,
+      "举饮帧": 2803,
+      "见底帧": 2826
+    },
+    {
+      "满杯帧": 2927,
+      "举饮帧": 3025,
+      "见底帧": 3046
+    },
+    {
+      "满杯帧": 3139,
+      "举饮帧": 3202,
+      "见底帧": 3235
+    }
+  ],
+  "overall_status": "PASS",
+  "camera_samples": [
+    {
+      "frame": 1,
+      "camera": "01  大雪三日",
+      "xyz": [
+        13.11,
+        -1315.60999,
+        1.27
+      ],
+      "forward": [
+        0.80187,
+        -0.59149,
+        0.08452
+      ],
+      "lens": 35.0,
+      "focus": null
+    },
+    {
+      "frame": 153,
+      "camera": "01  大雪三日",
+      "xyz": [
+        13.11,
+        -1315.60999,
+        1.27
+      ],
+      "forward": [
+        0.80187,
+        -0.59149,
+        0.08452
+      ],
+      "lens": 35.0,
+      "focus": null
+    },
+    {
+      "frame": 306,
+      "camera": "01  大雪三日",
+      "xyz": [
+        13.11,
+        -1315.60999,
+        1.27
+      ],
+      "forward": [
+        0.80187,
+        -0.59149,
+        0.08452
+      ],
+      "lens": 35.0,
+      "focus": null
+    },
+    {
+      "frame": 307,
+      "camera": "02  声俱绝",
+      "xyz": [
+        15.49,
+        -1319.10999,
+        0.611
+      ],
+      "forward": [
+        0.41809,
+        -0.85924,
+        -0.29481
+      ],
+      "lens": 68.0,
+      "focus": 1.866
+    },
+    {
+      "frame": 393,
+      "camera": "02  声俱绝",
+      "xyz": [
+        15.44973,
+        -1319.11938,
+        0.55135
+      ],
+      "forward": [
+        0.4321,
+        -0.8597,
+        -0.27241
+      ],
+      "lens": 68.0,
+      "focus": 1.854
+    },
+    {
+      "frame": 480,
+      "camera": "02  声俱绝",
+      "xyz": [
+        15.409,
+        -1319.12903,
+        0.491
+      ],
+      "forward": [
+        0.44603,
+        -0.85951,
+        -0.2496
+      ],
+      "lens": 68.0,
+      "focus": 1.843
+    },
+    {
+      "frame": 481,
+      "camera": "03  袖中",
+      "xyz": [
+        16.356,
+        -1318.61804,
+        1.806
+      ],
+      "forward": [
+        0.70902,
+        -0.69973,
+        -0.08756
+      ],
+      "lens": 76.0,
+      "focus": 1.291
+    },
+    {
+      "frame": 525,
+      "camera": "03  袖中",
+      "xyz": [
+        16.26256,
+        -1318.68823,
+        1.7976
+      ],
+      "forward": [
+        0.75951,
+        -0.64652,
+        -0.07174
+      ],
+      "lens": 76.0,
+      "focus": 1.329
+    },
+    {
+      "frame": 570,
+      "camera": "03  袖中",
+      "xyz": [
+        16.167,
+        -1318.76001,
+        1.789
+      ],
+      "forward": [
+        0.80676,
+        -0.58826,
+        -0.05554
+      ],
+      "lens": 76.0,
+      "focus": 1.368
+    },
+    {
+      "frame": 571,
+      "camera": "04  一小舟",
+      "xyz": [
+        10.47,
+        -1315.31995,
+        2.08
+      ],
+      "forward": [
+        0.79095,
+        -0.60423,
+        -0.09647
+      ],
+      "lens": 36.0,
+      "focus": null
+    },
+    {
+      "frame": 632,
+      "camera": "04  一小舟",
+      "xyz": [
+        10.2165,
+        -1315.88501,
+        1.912
+      ],
+      "forward": [
+        0.81681,
+        -0.56986,
+        -0.08989
+      ],
+      "lens": 36.0,
+      "focus": null
+    },
+    {
+      "frame": 693,
+      "camera": "04  一小舟",
+      "xyz": [
+        9.963,
+        -1316.44995,
+        1.744
+      ],
+      "forward": [
+        0.84113,
+        -0.53438,
+        -0.08331
+      ],
+      "lens": 36.0,
+      "focus": null
+    },
+    {
+      "frame": 694,
+      "camera": "05  解缆",
+      "xyz": [
+        17.371,
+        -1321.06396,
+        1.047
+      ],
+      "forward": [
+        -0.67976,
+        -0.67803,
+        -0.27965
+      ],
+      "lens": 53.0,
+      "focus": 1.162
+    },
+    {
+      "frame": 715,
+      "camera": "05  解缆",
+      "xyz": [
+        17.30019,
+        -1321.0376,
+        1.07679
+      ],
+      "forward": [
+        -0.68363,
+        -0.68916,
+        -0.24024
+      ],
+      "lens": 53.0,
+      "focus": 1.261
+    },
+    {
+      "frame": 737,
+      "camera": "05  解缆",
+      "xyz": [
+        17.226,
+        -1321.01001,
+        1.108
+      ],
+      "forward": [
+        -0.68641,
+        -0.69959,
+        -0.19852
+      ],
+      "lens": 53.0,
+      "focus": 1.365
+    },
+    {
+      "frame": 738,
+      "camera": "06  摇橹",
+      "xyz": [
+        13.78596,
+        -1325.12976,
+        0.516
+      ],
+      "forward": [
+        0.75465,
+        0.61209,
+        -0.23633
+      ],
+      "lens": 46.0,
+      "focus": 1.828
+    },
+    {
+      "frame": 761,
+      "camera": "06  摇橹",
+      "xyz": [
+        13.87268,
+        -1325.03723,
+        0.4765
+      ],
+      "forward": [
+        0.77411,
+        0.59106,
+        -0.22671
+      ],
+      "lens": 46.0,
+      "focus": 1.822
+    },
+    {
+      "frame": 784,
+      "camera": "06  摇橹",
+      "xyz": [
+        14.30575,
+        -1324.86865,
+        0.437
+      ],
+      "forward": [
+        0.74673,
+        0.62871,
+        -0.21707
+      ],
+      "lens": 46.0,
+      "focus": 1.815
+    },
+    {
+      "frame": 785,
+      "camera": "07  拥毳衣炉火",
+      "xyz": [
+        14.24664,
+        -1318.3186,
+        0.69078
+      ],
+      "forward": [
+        0.89326,
+        -0.37228,
+        -0.252
+      ],
+      "lens": 59.0,
+      "focus": 1.199
+    },
+    {
+      "frame": 805,
+      "camera": "07  拥毳衣炉火",
+      "xyz": [
+        14.00779,
+        -1317.96826,
+        0.72694
+      ],
+      "forward": [
+        0.91072,
+        -0.31609,
+        -0.26586
+      ],
+      "lens": 59.0,
+      "focus": 1.195
+    },
+    {
+      "frame": 835,
+      "camera": "07  拥毳衣炉火",
+      "xyz": [
+        13.50709,
+        -1317.09924,
+        0.66749
+      ],
+      "forward": [
+        0.92921,
+        -0.27121,
+        -0.25102
+      ],
+      "lens": 59.0,
+      "focus": 1.19
+    },
+    {
+      "frame": 841,
+      "camera": "07  拥毳衣炉火",
+      "xyz": [
+        13.39998,
+        -1316.91003,
+        0.66294
+      ],
+      "forward": [
+        0.93218,
+        -0.26282,
+        -0.24892
+      ],
+      "lens": 59.0,
+      "focus": 1.189
+    },
+    {
+      "frame": 868,
+      "camera": "07  拥毳衣炉火",
+      "xyz": [
+        12.92007,
+        -1315.94714,
+        0.68918
+      ],
+      "forward": [
+        0.93514,
+        -0.23352,
+        -0.26641
+      ],
+      "lens": 59.0,
+      "focus": 1.184
+    },
+    {
+      "frame": 897,
+      "camera": "07  拥毳衣炉火",
+      "xyz": [
+        12.36445,
+        -1314.65137,
+        0.64949
+      ],
+      "forward": [
+        0.94282,
+        -0.22324,
+        -0.24748
+      ],
+      "lens": 59.0,
+      "focus": 1.179
+    },
+    {
+      "frame": 898,
+      "camera": "08  独往",
+      "xyz": [
+        14.58694,
+        -1313.08105,
+        1.191
+      ],
+      "forward": [
+        -0.35008,
+        -0.92983,
+        -0.11337
+      ],
+      "lens": 62.0,
+      "focus": 2.373
+    },
+    {
+      "frame": 951,
+      "camera": "08  独往",
+      "xyz": [
+        13.67458,
+        -1310.36743,
+        1.15576
+      ],
+      "forward": [
+        -0.46173,
+        -0.88227,
+        -0.0917
+      ],
+      "lens": 62.0,
+      "focus": 2.242
+    },
+    {
+      "frame": 989,
+      "camera": "08  独往",
+      "xyz": [
+        13.01436,
+        -1308.22339,
+        1.1305
+      ],
+      "forward": [
+        -0.55025,
+        -0.83154,
+        -0.07596
+      ],
+      "lens": 62.0,
+      "focus": 2.149
+    },
+    {
+      "frame": 1080,
+      "camera": "08  独往",
+      "xyz": [
+        11.36172,
+        -1302.24438,
+        1.07
+      ],
+      "forward": [
+        -0.69936,
+        -0.71374,
+        -0.03846
+      ],
+      "lens": 62.0,
+      "focus": 1.924
+    },
+    {
+      "frame": 1081,
+      "camera": "09  一痕一点一芥",
+      "xyz": [
+        -6.586,
+        -194.92599,
+        1.254
+      ],
+      "forward": [
+        0.80368,
+        0.58483,
+        -0.10989
+      ],
+      "lens": 34.0,
+      "focus": null
+    },
+    {
+      "frame": 1456,
+      "camera": "09  一痕一点一芥",
+      "xyz": [
+        -167.05231,
+        -118.01474,
+        36.78398
+      ],
+      "forward": [
+        0.98642,
+        0.03395,
+        -0.16067
+      ],
+      "lens": 26.918,
+      "focus": null
+    },
+    {
+      "frame": 1500,
+      "camera": "09  一痕一点一芥",
+      "xyz": [
+        -203.43665,
+        -70.35524,
+        51.57748
+      ],
+      "forward": [
+        0.96514,
+        -0.19068,
+        -0.17927
+      ],
+      "lens": 26.926,
+      "focus": null
+    },
+    {
+      "frame": 1789,
+      "camera": "09  一痕一点一芥",
+      "xyz": [
+        -295.69162,
+        270.57797,
+        108.19007
+      ],
+      "forward": [
+        0.57548,
+        -0.80432,
+        -0.14795
+      ],
+      "lens": 28.0,
+      "focus": null
+    },
+    {
+      "frame": 1920,
+      "camera": "09  一痕一点一芥",
+      "xyz": [
+        -308.69299,
+        319.52625,
+        114.05489
+      ],
+      "forward": [
+        0.54855,
+        -0.82354,
+        -0.14449
+      ],
+      "lens": 28.0,
+      "focus": null
+    },
+    {
+      "frame": 1921,
+      "camera": "10  泊向阶前",
+      "xyz": [
+        -5.10138,
+        -15.15143,
+        1.127
+      ],
+      "forward": [
+        0.30638,
+        0.95009,
+        -0.05885
+      ],
+      "lens": 28.0,
+      "focus": null
+    },
+    {
+      "frame": 1985,
+      "camera": "10  泊向阶前",
+      "xyz": [
+        -2.09016,
+        -13.22364,
+        1.1075
+      ],
+      "forward": [
+        0.30923,
+        0.94926,
+        -0.05736
+      ],
+      "lens": 28.0,
+      "focus": null
+    },
+    {
+      "frame": 2049,
+      "camera": "10  泊向阶前",
+      "xyz": [
+        0.13343,
+        -12.64635,
+        1.088
+      ],
+      "forward": [
+        0.2162,
+        0.97475,
+        -0.05587
+      ],
+      "lens": 28.0,
+      "focus": null
+    },
+    {
+      "frame": 2050,
+      "camera": "11  系舟",
+      "xyz": [
+        3.878,
+        -15.71,
+        1.262
+      ],
+      "forward": [
+        -0.73016,
+        0.68275,
+        -0.02689
+      ],
+      "lens": 39.0,
+      "focus": null
+    },
+    {
+      "frame": 2078,
+      "camera": "11  系舟",
+      "xyz": [
+        3.63828,
+        -15.31751,
+        1.35975
+      ],
+      "forward": [
+        -0.68415,
+        0.72854,
+        -0.03412
+      ],
+      "lens": 39.0,
+      "focus": null
+    },
+    {
+      "frame": 2107,
+      "camera": "11  系舟",
+      "xyz": [
+        3.39,
+        -14.911,
+        1.461
+      ],
+      "forward": [
+        -0.63344,
+        0.77267,
+        -0.04161
+      ],
+      "lens": 39.0,
+      "focus": null
+    },
+    {
+      "frame": 2108,
+      "camera": "12  阶上履痕",
+      "xyz": [
+        1.138,
+        -11.547,
+        1.39
+      ],
+      "forward": [
+        -0.64343,
+        0.70138,
+        -0.30668
+      ],
+      "lens": 55.0,
+      "focus": 1.829
+    },
+    {
+      "frame": 2141,
+      "camera": "12  阶上履痕",
+      "xyz": [
+        1.07322,
+        -10.36489,
+        2.07728
+      ],
+      "forward": [
+        -0.5596,
+        0.79539,
+        -0.23281
+      ],
+      "lens": 55.0,
+      "focus": 2.103
+    },
+    {
+      "frame": 2152,
+      "camera": "12  阶上履痕",
+      "xyz": [
+        1.0206,
+        -9.9156,
+        2.197
+      ],
+      "forward": [
+        -0.54576,
+        0.80742,
+        -0.2241
+      ],
+      "lens": 55.0,
+      "focus": 2.112
+    },
+    {
+      "frame": 2174,
+      "camera": "12  阶上履痕",
+      "xyz": [
+        0.891,
+        -9.176,
+        2.246
+      ],
+      "forward": [
+        -0.45857,
+        0.84166,
+        -0.28517
+      ],
+      "lens": 55.0,
+      "focus": 2.093
+    },
+    {
+      "frame": 2175,
+      "camera": "13  亭上有人",
+      "xyz": [
+        -3.64,
+        -5.05,
+        3.606
+      ],
+      "forward": [
+        0.7543,
+        0.60864,
+        -0.24614
+      ],
+      "lens": 32.0,
+      "focus": null
+    },
+    {
+      "frame": 2222,
+      "camera": "13  亭上有人",
+      "xyz": [
+        -2.216,
+        -4.8935,
+        3.422
+      ],
+      "forward": [
+        0.56001,
+        0.78287,
+        -0.27112
+      ],
+      "lens": 32.0,
+      "focus": null
+    },
+    {
+      "frame": 2269,
+      "camera": "13  亭上有人",
+      "xyz": [
+        -0.792,
+        -4.737,
+        3.238
+      ],
+      "forward": [
+        0.32576,
+        0.89795,
+        -0.29593
+      ],
+      "lens": 32.0,
+      "focus": null
+    },
+    {
+      "frame": 2270,
+      "camera": "14  炉正沸",
+      "xyz": [
+        -0.772,
+        -3.894,
+        2.612
+      ],
+      "forward": [
+        0.6042,
+        0.7776,
+        -0.174
+      ],
+      "lens": 61.0,
+      "focus": 1.667
+    },
+    {
+      "frame": 2310,
+      "camera": "14  炉正沸",
+      "xyz": [
+        -0.556,
+        -3.9855,
+        2.726
+      ],
+      "forward": [
+        0.51923,
+        0.82872,
+        -0.20886
+      ],
+      "lens": 61.0,
+      "focus": 1.661
+    },
+    {
+      "frame": 2350,
+      "camera": "14  炉正沸",
+      "xyz": [
+        -0.34,
+        -4.077,
+        2.84
+      ],
+      "forward": [
+        0.42892,
+        0.86992,
+        -0.24346
+      ],
+      "lens": 61.0,
+      "focus": 1.655
+    },
+    {
+      "frame": 2351,
+      "camera": "15  对望",
+      "xyz": [
+        -0.077,
+        -4.961,
+        3.137
+      ],
+      "forward": [
+        0.04721,
+        0.9812,
+        -0.18714
+      ],
+      "lens": 43.0,
+      "focus": 2.923
+    },
+    {
+      "frame": 2384,
+      "camera": "15  对望",
+      "xyz": [
+        -0.12084,
+        -4.91667,
+        3.07051
+      ],
+      "forward": [
+        0.04212,
+        0.98475,
+        -0.16882
+      ],
+      "lens": 43.0,
+      "focus": 2.86
+    },
+    {
+      "frame": 2418,
+      "camera": "15  对望",
+      "xyz": [
+        -0.166,
+        -4.871,
+        3.002
+      ],
+      "forward": [
+        0.03684,
+        0.98802,
+        -0.14988
+      ],
+      "lens": 43.0,
+      "focus": 2.795
+    },
+    {
+      "frame": 2419,
+      "camera": "16  湖中焉得",
+      "xyz": [
+        -0.568,
+        -3.872,
+        3.004
+      ],
+      "forward": [
+        -0.15591,
+        0.96819,
+        -0.19571
+      ],
+      "lens": 71.0,
+      "focus": 1.834
+    },
+    {
+      "frame": 2458,
+      "camera": "16  湖中焉得",
+      "xyz": [
+        -0.5367,
+        -3.80556,
+        2.9857
+      ],
+      "forward": [
+        -0.18205,
+        0.96457,
+        -0.19095
+      ],
+      "lens": 71.0,
+      "focus": 1.765
+    },
+    {
+      "frame": 2459,
+      "camera": "16  湖中焉得",
+      "xyz": [
+        -0.5359,
+        -3.80385,
+        2.98523
+      ],
+      "forward": [
+        -0.18272,
+        0.96447,
+        -0.19083
+      ],
+      "lens": 71.0,
+      "focus": 1.763
+    },
+    {
+      "frame": 2500,
+      "camera": "16  湖中焉得",
+      "xyz": [
+        -0.503,
+        -3.734,
+        2.966
+      ],
+      "forward": [
+        -0.21008,
+        0.95986,
+        -0.18582
+      ],
+      "lens": 71.0,
+      "focus": 1.69
+    },
+    {
+      "frame": 2501,
+      "camera": "17  拉余同饮",
+      "xyz": [
+        0.383,
+        -6.108,
+        3.22
+      ],
+      "forward": [
+        -0.39501,
+        0.91717,
+        -0.05248
+      ],
+      "lens": 39.0,
+      "focus": 3.83
+    },
+    {
+      "frame": 2548,
+      "camera": "17  拉余同饮",
+      "xyz": [
+        0.2702,
+        -5.9858,
+        3.17745
+      ],
+      "forward": [
+        -0.38435,
+        0.92266,
+        -0.03115
+      ],
+      "lens": 39.0,
+      "focus": 3.786
+    },
+    {
+      "frame": 2596,
+      "camera": "17  拉余同饮",
+      "xyz": [
+        0.155,
+        -5.861,
+        3.134
+      ],
+      "forward": [
+        -0.37322,
+        0.9277,
+        -0.00936
+      ],
+      "lens": 39.0,
+      "focus": 3.74
+    },
+    {
+      "frame": 2597,
+      "camera": "18  让席",
+      "xyz": [
+        -0.177,
+        -5.44,
+        3.14
+      ],
+      "forward": [
+        -0.04163,
+        0.99624,
+        -0.07593
+      ],
+      "lens": 34.0,
+      "focus": null
+    },
+    {
+      "frame": 2632,
+      "camera": "18  让席",
+      "xyz": [
+        0.06751,
+        -5.34289,
+        3.16268
+      ],
+      "forward": [
+        -0.0715,
+        0.98592,
+        -0.15115
+      ],
+      "lens": 34.0,
+      "focus": null
+    },
+    {
+      "frame": 2668,
+      "camera": "18  让席",
+      "xyz": [
+        0.319,
+        -5.243,
+        3.186
+      ],
+      "forward": [
+        -0.10136,
+        0.96846,
+        -0.2276
+      ],
+      "lens": 34.0,
+      "focus": null
+    },
+    {
+      "frame": 2669,
+      "camera": "19  其一 · 接杯",
+      "xyz": [
+        -0.607,
+        -2.907,
+        2.614
+      ],
+      "forward": [
+        0.55621,
+        0.76095,
+        -0.33405
+      ],
+      "lens": 61.0,
+      "focus": 1.206
+    },
+    {
+      "frame": 2693,
+      "camera": "19  其一 · 接杯",
+      "xyz": [
+        -0.57445,
+        -2.90042,
+        2.5831
+      ],
+      "forward": [
+        0.54147,
+        0.77838,
+        -0.31769
+      ],
+      "lens": 61.0,
+      "focus": 1.165
+    },
+    {
+      "frame": 2705,
+      "camera": "19  其一 · 接杯",
+      "xyz": [
+        -0.55818,
+        -2.89714,
+        2.56764
+      ],
+      "forward": [
+        0.5339,
+        0.78688,
+        -0.30947
+      ],
+      "lens": 61.0,
+      "focus": 1.145
+    },
+    {
+      "frame": 2712,
+      "camera": "19  其一 · 接杯",
+      "xyz": [
+        -0.54868,
+        -2.89522,
+        2.55863
+      ],
+      "forward": [
+        0.52941,
+        0.79177,
+        -0.30466
+      ],
+      "lens": 61.0,
+      "focus": 1.133
+    },
+    {
+      "frame": 2742,
+      "camera": "19  其一 · 接杯",
+      "xyz": [
+        -0.508,
+        -2.887,
+        2.52
+      ],
+      "forward": [
+        0.50968,
+        0.81215,
+        -0.28398
+      ],
+      "lens": 61.0,
+      "focus": 1.081
+    },
+    {
+      "frame": 2743,
+      "camera": "20  盛情",
+      "xyz": [
+        -0.822,
+        -2.947,
+        2.802
+      ],
+      "forward": [
+        0.58584,
+        0.79077,
+        -0.17742
+      ],
+      "lens": 61.0,
+      "focus": 1.381
+    },
+    {
+      "frame": 2804,
+      "camera": "20  盛情",
+      "xyz": [
+        -0.768,
+        -2.8835,
+        2.7835
+      ],
+      "forward": [
+        0.58579,
+        0.79457,
+        -0.15972
+      ],
+      "lens": 61.0,
+      "focus": 1.314
+    },
+    {
+      "frame": 2811,
+      "camera": "20  盛情",
+      "xyz": [
+        -0.7618,
+        -2.87621,
+        2.78138
+      ],
+      "forward": [
+        0.58577,
+        0.79499,
+        -0.15769
+      ],
+      "lens": 61.0,
+      "focus": 1.306
+    },
+    {
+      "frame": 2865,
+      "camera": "20  盛情",
+      "xyz": [
+        -0.714,
+        -2.82,
+        2.765
+      ],
+      "forward": [
+        0.58555,
+        0.79811,
+        -0.14197
+      ],
+      "lens": 61.0,
+      "focus": 1.247
+    },
+    {
+      "frame": 2866,
+      "camera": "21  其二 · 再斟",
+      "xyz": [
+        -0.946,
+        -3.542,
+        2.909
+      ],
+      "forward": [
+        0.57597,
+        0.76112,
+        -0.29824
+      ],
+      "lens": 48.0,
+      "focus": 1.804
+    },
+    {
+      "frame": 2900,
+      "camera": "21  其二 · 再斟",
+      "xyz": [
+        -0.9395,
+        -3.4395,
+        2.899
+      ],
+      "forward": [
+        0.59608,
+        0.74179,
+        -0.30731
+      ],
+      "lens": 48.0,
+      "focus": 1.749
+    },
+    {
+      "frame": 2903,
+      "camera": "21  其二 · 再斟",
+      "xyz": [
+        -0.93893,
+        -3.43046,
+        2.89812
+      ],
+      "forward": [
+        0.59783,
+        0.74005,
+        -0.3081
+      ],
+      "lens": 48.0,
+      "focus": 1.744
+    },
+    {
+      "frame": 2934,
+      "camera": "21  其二 · 再斟",
+      "xyz": [
+        -0.933,
+        -3.337,
+        2.889
+      ],
+      "forward": [
+        0.61557,
+        0.7218,
+        -0.31634
+      ],
+      "lens": 48.0,
+      "focus": 1.694
+    },
+    {
+      "frame": 2935,
+      "camera": "22  望雪",
+      "xyz": [
+        0.17,
+        -5.226,
+        3.028
+      ],
+      "forward": [
+        -0.04804,
+        0.98918,
+        -0.1386
+      ],
+      "lens": 40.0,
+      "focus": null
+    },
+    {
+      "frame": 2970,
+      "camera": "22  望雪",
+      "xyz": [
+        0.09261,
+        -5.27382,
+        3.03885
+      ],
+      "forward": [
+        -0.04161,
+        0.98927,
+        -0.14003
+      ],
+      "lens": 40.0,
+      "focus": null
+    },
+    {
+      "frame": 3006,
+      "camera": "22  望雪",
+      "xyz": [
+        0.013,
+        -5.323,
+        3.05
+      ],
+      "forward": [
+        -0.035,
+        0.98932,
+        -0.14151
+      ],
+      "lens": 40.0,
+      "focus": null
+    },
+    {
+      "frame": 3007,
+      "camera": "23  会意",
+      "xyz": [
+        0.732,
+        -3.021,
+        2.881
+      ],
+      "forward": [
+        -0.51065,
+        0.83225,
+        -0.21585
+      ],
+      "lens": 64.0,
+      "focus": 1.381
+    },
+    {
+      "frame": 3044,
+      "camera": "23  会意",
+      "xyz": [
+        0.739,
+        -2.974,
+        2.9025
+      ],
+      "forward": [
+        -0.51972,
+        0.82236,
+        -0.23153
+      ],
+      "lens": 64.0,
+      "focus": 1.362
+    },
+    {
+      "frame": 3081,
+      "camera": "23  会意",
+      "xyz": [
+        0.746,
+        -2.927,
+        2.924
+      ],
+      "forward": [
+        -0.52853,
+        0.81215,
+        -0.24714
+      ],
+      "lens": 64.0,
+      "focus": 1.343
+    },
+    {
+      "frame": 3082,
+      "camera": "24  其三 · 酒线",
+      "xyz": [
+        -0.217,
+        -2.614,
+        2.428
+      ],
+      "forward": [
+        0.33174,
+        0.89924,
+        -0.28516
+      ],
+      "lens": 72.0,
+      "focus": 0.708
+    },
+    {
+      "frame": 3114,
+      "camera": "24  其三 · 酒线",
+      "xyz": [
+        -0.23374,
+        -2.62237,
+        2.41323
+      ],
+      "forward": [
+        0.34468,
+        0.89928,
+        -0.26923
+      ],
+      "lens": 72.0,
+      "focus": 0.72
+    },
+    {
+      "frame": 3119,
+      "camera": "24  其三 · 酒线",
+      "xyz": [
+        -0.23635,
+        -2.62368,
+        2.41092
+      ],
+      "forward": [
+        0.34669,
+        0.89925,
+        -0.26674
+      ],
+      "lens": 72.0,
+      "focus": 0.722
+    },
+    {
+      "frame": 3147,
+      "camera": "24  其三 · 酒线",
+      "xyz": [
+        -0.251,
+        -2.631,
+        2.398
+      ],
+      "forward": [
+        0.35792,
+        0.8989,
+        -0.25273
+      ],
+      "lens": 72.0,
+      "focus": 0.732
+    },
+    {
+      "frame": 3148,
+      "camera": "25  强饮",
+      "xyz": [
+        -0.878,
+        -2.627,
+        2.854
+      ],
+      "forward": [
+        0.70712,
+        0.67772,
+        -0.20168
+      ],
+      "lens": 69.0,
+      "focus": 1.225
+    },
+    {
+      "frame": 3204,
+      "camera": "25  强饮",
+      "xyz": [
+        -0.91765,
+        -2.58785,
+        2.83864
+      ],
+      "forward": [
+        0.73902,
+        0.64845,
+        -0.18267
+      ],
+      "lens": 69.0,
+      "focus": 1.237
+    },
+    {
+      "frame": 3210,
+      "camera": "25  强饮",
+      "xyz": [
+        -0.92189,
+        -2.58365,
+        2.83699
+      ],
+      "forward": [
+        0.74234,
+        0.64521,
+        -0.18063
+      ],
+      "lens": 69.0,
+      "focus": 1.238
+    },
+    {
+      "frame": 3261,
+      "camera": "25  强饮",
+      "xyz": [
+        -0.958,
+        -2.548,
+        2.823
+      ],
+      "forward": [
+        0.76985,
+        0.617,
+        -0.16325
+      ],
+      "lens": 69.0,
+      "focus": 1.25
+    },
+    {
+      "frame": 3262,
+      "camera": "26  置杯",
+      "xyz": [
+        0.152,
+        -2.482,
+        2.894
+      ],
+      "forward": [
+        -0.19283,
+        0.66602,
+        -0.72057
+      ],
+      "lens": 54.0,
+      "focus": 0.788
+    },
+    {
+      "frame": 3292,
+      "camera": "26  置杯",
+      "xyz": [
+        0.14856,
+        -2.51544,
+        2.88121
+      ],
+      "forward": [
+        -0.17537,
+        0.63873,
+        -0.74918
+      ],
+      "lens": 54.0,
+      "focus": 0.854
+    },
+    {
+      "frame": 3323,
+      "camera": "26  置杯",
+      "xyz": [
+        0.145,
+        -2.55,
+        2.868
+      ],
+      "forward": [
+        -0.15742,
+        0.60906,
+        -0.77734
+      ],
+      "lens": 54.0,
+      "focus": 0.921
+    },
+    {
+      "frame": 3324,
+      "camera": "27  客此",
+      "xyz": [
+        -0.221,
+        -5.597,
+        3.402
+      ],
+      "forward": [
+        0.0701,
+        0.96874,
+        -0.23796
+      ],
+      "lens": 50.0,
+      "focus": null
+    },
+    {
+      "frame": 3374,
+      "camera": "27  客此",
+      "xyz": [
+        0.06167,
+        -5.53858,
+        3.31339
+      ],
+      "forward": [
+        -0.00553,
+        0.97889,
+        -0.20431
+      ],
+      "lens": 50.0,
+      "focus": null
+    },
+    {
+      "frame": 3425,
+      "camera": "27  客此",
+      "xyz": [
+        0.35,
+        -5.479,
+        3.223
+      ],
+      "forward": [
+        -0.0832,
+        0.98197,
+        -0.16974
+      ],
+      "lens": 50.0,
+      "focus": null
+    },
+    {
+      "frame": 3426,
+      "camera": "28  一揖",
+      "xyz": [
+        -0.569,
+        -5.876,
+        3.347
+      ],
+      "forward": [
+        0.15278,
+        0.98186,
+        -0.1123
+      ],
+      "lens": 32.0,
+      "focus": null
+    },
+    {
+      "frame": 3489,
+      "camera": "28  一揖",
+      "xyz": [
+        -0.968,
+        -5.9225,
+        3.353
+      ],
+      "forward": [
+        0.14771,
+        0.98342,
+        -0.10517
+      ],
+      "lens": 32.0,
+      "focus": null
+    },
+    {
+      "frame": 3552,
+      "camera": "28  一揖",
+      "xyz": [
+        -1.367,
+        -5.969,
+        3.359
+      ],
+      "forward": [
+        0.14262,
+        0.98491,
+        -0.09804
+      ],
+      "lens": 32.0,
+      "focus": null
+    },
+    {
+      "frame": 3553,
+      "camera": "29  下船",
+      "xyz": [
+        5.21,
+        -14.167,
+        2.433
+      ],
+      "forward": [
+        -0.55738,
+        0.82991,
+        0.02398
+      ],
+      "lens": 38.0,
+      "focus": null
+    },
+    {
+      "frame": 3600,
+      "camera": "29  下船",
+      "xyz": [
+        4.47779,
+        -14.65877,
+        2.20938
+      ],
+      "forward": [
+        -0.62468,
+        0.78076,
+        -0.0137
+      ],
+      "lens": 38.0,
+      "focus": null
+    },
+    {
+      "frame": 3648,
+      "camera": "29  下船",
+      "xyz": [
+        3.73,
+        -15.161,
+        1.981
+      ],
+      "forward": [
+        -0.68798,
+        0.72385,
+        -0.05216
+      ],
+      "lens": 38.0,
+      "focus": null
+    },
+    {
+      "frame": 3649,
+      "camera": "30  相扶",
+      "xyz": [
+        1.897,
+        -14.263,
+        1.812
+      ],
+      "forward": [
+        -0.66593,
+        0.73151,
+        -0.14641
+      ],
+      "lens": 37.0,
+      "focus": null
+    },
+    {
+      "frame": 3666,
+      "camera": "30  相扶",
+      "xyz": [
+        1.744,
+        -14.3655,
+        1.7245
+      ],
+      "forward": [
+        -0.62793,
+        0.76129,
+        -0.16171
+      ],
+      "lens": 37.0,
+      "focus": null
+    },
+    {
+      "frame": 3667,
+      "camera": "30  相扶",
+      "xyz": [
+        1.735,
+        -14.37153,
+        1.71935
+      ],
+      "forward": [
+        -0.62564,
+        0.76298,
+        -0.16261
+      ],
+      "lens": 37.0,
+      "focus": null
+    },
+    {
+      "frame": 3683,
+      "camera": "30  相扶",
+      "xyz": [
+        1.591,
+        -14.468,
+        1.637
+      ],
+      "forward": [
+        -0.58836,
+        0.78899,
+        -0.17697
+      ],
+      "lens": 37.0,
+      "focus": null
+    },
+    {
+      "frame": 3684,
+      "camera": "31  回缆",
+      "xyz": [
+        -0.489,
+        -10.395,
+        1.281
+      ],
+      "forward": [
+        -0.62041,
+        -0.57245,
+        -0.53609
+      ],
+      "lens": 61.0,
+      "focus": 1.293
+    },
+    {
+      "frame": 3695,
+      "camera": "31  回缆",
+      "xyz": [
+        -0.529,
+        -10.406,
+        1.2975
+      ],
+      "forward": [
+        -0.62661,
+        -0.58987,
+        -0.50932
+      ],
+      "lens": 61.0,
+      "focus": 1.3
+    },
+    {
+      "frame": 3706,
+      "camera": "31  回缆",
+      "xyz": [
+        -0.569,
+        -10.417,
+        1.314
+      ],
+      "forward": [
+        -0.63202,
+        -0.60677,
+        -0.48205
+      ],
+      "lens": 61.0,
+      "focus": 1.307
+    },
+    {
+      "frame": 3707,
+      "camera": "32  离岸",
+      "xyz": [
+        -5.329,
+        -13.369,
+        0.626
+      ],
+      "forward": [
+        0.41865,
+        0.85872,
+        -0.29552
+      ],
+      "lens": 54.0,
+      "focus": 1.868
+    },
+    {
+      "frame": 3722,
+      "camera": "32  离岸",
+      "xyz": [
+        -5.31772,
+        -13.37164,
+        0.551
+      ],
+      "forward": [
+        0.43161,
+        0.86451,
+        -0.25757
+      ],
+      "lens": 54.0,
+      "focus": 1.907
+    },
+    {
+      "frame": 3738,
+      "camera": "32  离岸",
+      "xyz": [
+        -5.27143,
+        -13.26974,
+        0.471
+      ],
+      "forward": [
+        0.46965,
+        0.85586,
+        -0.21665
+      ],
+      "lens": 54.0,
+      "focus": 1.948
+    },
+    {
+      "frame": 3739,
+      "camera": "33  回望",
+      "xyz": [
+        2.01066,
+        -14.14144,
+        1.361
+      ],
+      "forward": [
+        -0.70018,
+        0.70756,
+        -0.0954
+      ],
+      "lens": 41.0,
+      "focus": 2.987
+    },
+    {
+      "frame": 3799,
+      "camera": "33  回望",
+      "xyz": [
+        2.41868,
+        -15.58543,
+        1.29902
+      ],
+      "forward": [
+        -0.31924,
+        0.94418,
+        -0.08132
+      ],
+      "lens": 41.0,
+      "focus": 2.72
+    },
+    {
+      "frame": 3860,
+      "camera": "33  回望",
+      "xyz": [
+        3.73701,
+        -17.9526,
+        1.236
+      ],
+      "forward": [
+        0.01397,
+        0.99766,
+        -0.06698
+      ],
+      "lens": 41.0,
+      "focus": 2.448
+    },
+    {
+      "frame": 3861,
+      "camera": "34  痴人",
+      "xyz": [
+        3.94535,
+        -14.19308,
+        1.891
+      ],
+      "forward": [
+        -0.99211,
+        0.08247,
+        -0.09448
+      ],
+      "lens": 64.0,
+      "focus": 1.683
+    },
+    {
+      "frame": 3916,
+      "camera": "34  痴人",
+      "xyz": [
+        6.01552,
+        -17.07658,
+        1.9137
+      ],
+      "forward": [
+        -0.93379,
+        0.3389,
+        -0.1148
+      ],
+      "lens": 64.0,
+      "focus": 1.713
+    },
+    {
+      "frame": 3924,
+      "camera": "34  痴人",
+      "xyz": [
+        6.25096,
+        -17.54328,
+        1.917
+      ],
+      "forward": [
+        -0.92323,
+        0.36575,
+        -0.11776
+      ],
+      "lens": 64.0,
+      "focus": 1.718
+    },
+    {
+      "frame": 3987,
+      "camera": "34  痴人",
+      "xyz": [
+        7.82498,
+        -21.48879,
+        1.943
+      ],
+      "forward": [
+        -0.84246,
+        0.51999,
+        -0.14097
+      ],
+      "lens": 64.0,
+      "focus": 1.752
+    },
+    {
+      "frame": 3988,
+      "camera": "35  无言",
+      "xyz": [
+        8.39416,
+        -21.63856,
+        1.234
+      ],
+      "forward": [
+        -0.73906,
+        -0.67033,
+        -0.06672
+      ],
+      "lens": 69.0,
+      "focus": 1.649
+    },
+    {
+      "frame": 4037,
+      "camera": "35  无言",
+      "xyz": [
+        9.33045,
+        -24.98991,
+        1.18005
+      ],
+      "forward": [
+        -0.82892,
+        -0.55759,
+        -0.04467
+      ],
+      "lens": 69.0,
+      "focus": 1.637
+    },
+    {
+      "frame": 4087,
+      "camera": "35  无言",
+      "xyz": [
+        9.98337,
+        -28.51115,
+        1.125
+      ],
+      "forward": [
+        -0.89864,
+        -0.43813,
+        -0.02214
+      ],
+      "lens": 69.0,
+      "focus": 1.626
+    },
+    {
+      "frame": 4088,
+      "camera": "36  灯影",
+      "xyz": [
+        12.352,
+        -35.478,
+        2.151
+      ],
+      "forward": [
+        -0.51523,
+        0.84518,
+        -0.14217
+      ],
+      "lens": 40.0,
+      "focus": null
+    },
+    {
+      "frame": 4132,
+      "camera": "36  灯影",
+      "xyz": [
+        13.261,
+        -46.298,
+        3.236
+      ],
+      "forward": [
+        -0.38418,
+        0.91929,
+        -0.08553
+      ],
+      "lens": 40.0,
+      "focus": null
+    },
+    {
+      "frame": 4135,
+      "camera": "36  灯影",
+      "xyz": [
+        13.32298,
+        -47.03573,
+        3.30998
+      ],
+      "forward": [
+        -0.37479,
+        0.92351,
+        -0.08164
+      ],
+      "lens": 40.0,
+      "focus": null
+    },
+    {
+      "frame": 4176,
+      "camera": "36  灯影",
+      "xyz": [
+        14.17,
+        -57.118,
+        4.321
+      ],
+      "forward": [
+        -0.24244,
+        0.96975,
+        -0.02862
+      ],
+      "lens": 40.0,
+      "focus": null
+    },
+    {
+      "frame": 4177,
+      "camera": "37  又归于寂静",
+      "xyz": [
+        5.482,
+        -34.627,
+        0.466
+      ],
+      "forward": [
+        -0.19933,
+        0.9785,
+        -0.05292
+      ],
+      "lens": 118.0,
+      "focus": null
+    },
+    {
+      "frame": 4248,
+      "camera": "37  又归于寂静",
+      "xyz": [
+        6.14533,
+        -39.38648,
+        0.52757
+      ],
+      "forward": [
+        -0.20001,
+        0.97703,
+        -0.07353
+      ],
+      "lens": 118.0,
+      "focus": null
+    },
+    {
+      "frame": 4320,
+      "camera": "37  又归于寂静",
+      "xyz": [
+        6.818,
+        -44.213,
+        0.59
+      ],
+      "forward": [
+        -0.2006,
+        0.97511,
+        -0.0944
+      ],
+      "lens": 118.0,
+      "focus": null
+    }
+  ],
+  "visibility_difference": [
+    "交领 • 内",
+    "交领 • 内.001",
+    "交领 • 外",
+    "交领 • 外.001",
+    "余 • 下裳",
+    "佩玉",
+    "佩玉.001",
+    "兽足",
+    "兽足.001",
+    "兽足.002",
+    "发 • 后颈",
+    "发 • 后颈.001",
+    "发 • 后颈.002",
+    "发 • 后颈.003",
+    "发际 • 归拢",
+    "发际 • 归拢.001",
+    "叠帕",
+    "叠帕.001",
+    "叠帕.002",
+    "叠帕.003",
+    "口腔 • 舌",
+    "口腔 • 舌.001",
+    "围颈 • 绞布",
+    "垂带",
+    "垂带.001",
+    "夹舱",
+    "夹舱.001",
+    "履底",
+    "履底.001",
+    "履底.002",
+    "履底.003",
+    "巾 • 勒额",
+    "巾 • 素纱",
+    "巾 • 缘",
+    "巾 • 褶一道",
+    "布帕 • 风帽",
+    "弦纹",
+    "弦纹.001",
+    "弦纹.002",
+    "弦纹.003",
+    "弦纹.004",
+    "手 • L",
+    "手 • L.001",
+    "手 • R",
+    "手 • R.001",
+    "手把 • 缠索",
+    "手把 • 缠索.001",
+    "手把 • 缠索.002",
+    "手把 • 缠索.003",
+    "提耳 • 木柄",
+    "提耳 • 木柄.001",
+    "搭扣",
+    "柱•箍",
+    "横舱板 • 肋材与销",
+    "橹 • 叶",
+    "橹 • 手把",
+    "橹 • 柄",
+    "橹支 • 桩",
+    "橹支 • 环",
+    "毳衣 • 毛领芯",
+    "水汽.001",
+    "水汽.002",
+    "水汽.003",
+    "炉 • 炽心",
+    "炉盘",
+    "炉腹",
+    "炭 • 裂松",
+    "炭 • 裂松.001",
+    "炭 • 裂松.002",
+    "炭 • 裂松.003",
+    "炭 • 裂松.004",
+    "炭 • 裂松.005",
+    "炭 • 裂松.006",
+    "炭 • 裂松.007",
+    "炭 • 裂松.008",
+    "炭 • 裂松.009",
+    "炭 • 裂松.010",
+    "炭 • 裂松.011",
+    "炭 • 裂松.012",
+    "炭 • 裂松.013",
+    "炭 • 裂松.014",
+    "炭 • 裂松.015",
+    "炭 • 裂松.016",
+    "炭 • 裂松.017",
+    "炭 • 裂松.018",
+    "炭 • 裂松.019",
+    "炭 • 裂松.020",
+    "炭 • 裂松.021",
+    "炭 • 裂松.022",
+    "炭 • 裂松.023",
+    "炭 • 裂松.024",
+    "炭 • 裂松.025",
+    "炭 • 裂松.026",
+    "炭 • 裂松.027",
+    "炭 • 裂松.028",
+    "炭 • 裂松.029",
+    "炭 • 裂松.030",
+    "炭 • 裂松.031",
+    "炭 • 裂松.032",
+    "炭 • 裂松.033",
+    "炭 • 裂松.034",
+    "炭 • 裂松.035",
+    "炭 • 裂松.036",
+    "炭 • 裂松.037",
+    "炭 • 裂松.038",
+    "炭 • 裂松.039",
+    "炭 • 裂松.040",
+    "炭 • 裂松.041",
+    "炭 • 裂松.042",
+    "炭 • 裂松.043",
+    "炭 • 裂松.044",
+    "皂履",
+    "皂履.001",
+    "皂履.002",
+    "皂履.003",
+    "眉",
+    "眉.001",
+    "眉锋 • 随脸",
+    "眉锋 • 随脸.001",
+    "眼 • L",
+    "眼 • L.001",
+    "眼 • R",
+    "眼 • R.001",
+    "睫",
+    "睫.001",
+    "瞳 • 映光",
+    "瞳 • 映光.001",
+    "瞳 • 映光.002",
+    "瞳 • 映光.003",
+    "瞳 • 映光.004",
+    "瞳 • 映光.005",
+    "瞳 • 映光.006",
+    "瞳 • 映光.007",
+    "积雪",
+    "积雪.001",
+    "穗",
+    "穗.001",
+    "穗.002",
+    "穗.003",
+    "箍",
+    "箍.001",
+    "箍.002",
+    "箍.003",
+    "箍.004",
+    "箍.005",
+    "箍.006",
+    "篷 • 积雪",
+    "篷 • 箬席",
+    "篾条",
+    "系缆 • 环座",
+    "系缆 • 环座.001",
+    "系缆 • 环座.002",
+    "结",
+    "结.001",
+    "结.002",
+    "结.003",
+    "绕桩",
+    "绕桩.001",
+    "绕桩.002",
+    "绕桩.003",
+    "绦带 • 束腰",
+    "绦带 • 束腰.001",
+    "绳扣",
+    "缆桩 • 回舟",
+    "耳环",
+    "耳环.001",
+    "耳钉",
+    "耳钉.001",
+    "肩衣 • 覆背",
+    "肩衣 • 覆背.001",
+    "腿布",
+    "腿布.001",
+    "腿布.002",
+    "腿布.003",
+    "舟子 • 下裳",
+    "舟客 • 木蒲座",
+    "舷板 • 第1道",
+    "舷板 • 第1道.001",
+    "舷板 • 第2道",
+    "舷板 • 第2道.001",
+    "舷板 • 第3道",
+    "舷板 • 第3道.001",
+    "舷板 • 第4道",
+    "舷板 • 第4道.001",
+    "舷板 • 第5道",
+    "舷板 • 第5道.001",
+    "舷板 • 第6道",
+    "舷板 • 第6道.001",
+    "艉封板",
+    "艏封板",
+    "艏枋",
+    "艏枋.001",
+    "草雪",
+    "草雪.001",
+    "草雪.002",
+    "草雪.003",
+    "草雪.004",
+    "草雪.005",
+    "草雪.006",
+    "衣 • 右衽",
+    "衣 • 右衽.001",
+    "袍袖 • .L",
+    "袍袖 • .L.001",
+    "袍袖 • .R",
+    "袍袖 • .R.001",
+    "褥",
+    "贴里 • 腕",
+    "贴里 • 腕.001",
+    "贴里 • 腕.002",
+    "贴里 • 腕.003",
+    "铆钉",
+    "铆钉.001",
+    "铆钉.002",
+    "铆钉.003",
+    "面部 • 余",
+    "面部 • 舟子",
+    "领 • 衬心",
+    "领 • 衬心.001",
+    "领圈 • 棉织",
+    "领圈 • 棉织.001",
+    "颈 • 绕带",
+    "颈 • 绕带.001",
+    "风眼",
+    "风眼 • 镶口",
+    "风眼 • 镶口.001",
+    "风眼 • 镶口.002",
+    "风眼 • 镶口.003",
+    "风眼 • 镶口.004",
+    "风眼 • 镶口.005",
+    "风眼 • 镶口.006",
+    "风眼 • 镶口.007",
+    "风眼 • 镶口.008",
+    "风眼 • 镶口.009",
+    "风眼 • 镶口.010",
+    "风眼 • 镶口.011",
+    "风眼 • 镶口.012",
+    "风眼 • 镶口.013",
+    "风眼 • 镶口.014",
+    "风眼 • 镶口.015",
+    "风眼 • 镶口.016",
+    "风眼 • 镶口.017",
+    "风眼.001",
+    "风眼.002",
+    "风眼.003",
+    "风眼.004",
+    "风眼.005",
+    "风眼.006",
+    "风眼.007",
+    "风眼.008",
+    "风眼.009",
+    "风眼.010",
+    "风眼.011",
+    "风眼.012",
+    "风眼.013",
+    "风眼.014",
+    "风眼.015",
+    "风眼.016",
+    "风眼.017",
+    "鬓 • 贴肤",
+    "鬓 • 贴肤.001",
+    "鬓 • 贴肤.002",
+    "鬓 • 贴肤.003",
+    "齿",
+    "齿 • 上颌",
+    "齿 • 上颌.001",
+    "齿 • 上颌.002",
+    "齿 • 上颌.003",
+    "齿 • 上颌.004",
+    "齿 • 上颌.005",
+    "齿 • 上颌.006",
+    "齿 • 上颌.007",
+    "齿 • 上颌.008",
+    "齿 • 上颌.009",
+    "齿 • 上颌.010",
+    "齿 • 上颌.011",
+    "齿.001",
+    "龙骨 • 杉底"
+  ]
+}

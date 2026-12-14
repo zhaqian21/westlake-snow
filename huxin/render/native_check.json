@@ -1,0 +1,256 @@
+{
+  "file": "Film.blend",
+  "sha256": "2c894dc0bedd410ed0ab1f4650c75f8983865823b9f75fe9d308228740ca3783",
+  "sound": "9eece276067f55708c0f5fea6c5eeb32f1ce754f4620693e6e7412f937f71fb5",
+  "images": 89,
+  "links": 0,
+  "objects": 2357,
+  "shots": [
+    {
+      "name": "01  大雪三日",
+      "frame": 1,
+      "lens": 35.0,
+      "aperture": 3.15
+    },
+    {
+      "name": "02  声俱绝",
+      "frame": 307,
+      "lens": 68.0,
+      "aperture": 5.6
+    },
+    {
+      "name": "03  袖中",
+      "frame": 481,
+      "lens": 76.0,
+      "aperture": 5.6
+    },
+    {
+      "name": "04  一小舟",
+      "frame": 571,
+      "lens": 36.0,
+      "aperture": 0
+    },
+    {
+      "name": "05  解缆",
+      "frame": 694,
+      "lens": 53.0,
+      "aperture": 7.6
+    },
+    {
+      "name": "06  摇橹",
+      "frame": 738,
+      "lens": 46.0,
+      "aperture": 8.0
+    },
+    {
+      "name": "07  拥毳衣炉火",
+      "frame": 785,
+      "lens": 59.0,
+      "aperture": 6.3
+    },
+    {
+      "name": "08  独往",
+      "frame": 898,
+      "lens": 62.0,
+      "aperture": 5.6
+    },
+    {
+      "name": "09  一痕一点一芥",
+      "frame": 1081,
+      "lens": 28.0,
+      "aperture": 0
+    },
+    {
+      "name": "10  泊向阶前",
+      "frame": 1921,
+      "lens": 28.0,
+      "aperture": 0
+    },
+    {
+      "name": "11  系舟",
+      "frame": 2050,
+      "lens": 39.0,
+      "aperture": 0
+    },
+    {
+      "name": "12  阶上履痕",
+      "frame": 2108,
+      "lens": 55.0,
+      "aperture": 9.5
+    },
+    {
+      "name": "13  亭上有人",
+      "frame": 2175,
+      "lens": 32.0,
+      "aperture": 0
+    },
+    {
+      "name": "14  炉正沸",
+      "frame": 2270,
+      "lens": 61.0,
+      "aperture": 5.6
+    },
+    {
+      "name": "15  对望",
+      "frame": 2351,
+      "lens": 43.0,
+      "aperture": 8.0
+    },
+    {
+      "name": "16  湖中焉得",
+      "frame": 2419,
+      "lens": 71.0,
+      "aperture": 6.3
+    },
+    {
+      "name": "17  拉余同饮",
+      "frame": 2501,
+      "lens": 39.0,
+      "aperture": 8.0
+    },
+    {
+      "name": "18  让席",
+      "frame": 2597,
+      "lens": 34.0,
+      "aperture": 0
+    },
+    {
+      "name": "19  其一 · 接杯",
+      "frame": 2669,
+      "lens": 61.0,
+      "aperture": 8.0
+    },
+    {
+      "name": "20  盛情",
+      "frame": 2743,
+      "lens": 61.0,
+      "aperture": 6.3
+    },
+    {
+      "name": "21  其二 · 再斟",
+      "frame": 2866,
+      "lens": 48.0,
+      "aperture": 9.5
+    },
+    {
+      "name": "22  望雪",
+      "frame": 2935,
+      "lens": 40.0,
+      "aperture": 0
+    },
+    {
+      "name": "23  会意",
+      "frame": 3007,
+      "lens": 64.0,
+      "aperture": 6.3
+    },
+    {
+      "name": "24  其三 · 酒线",
+      "frame": 3082,
+      "lens": 72.0,
+      "aperture": 9.5
+    },
+    {
+      "name": "25  强饮",
+      "frame": 3148,
+      "lens": 69.0,
+      "aperture": 8.0
+    },
+    {
+      "name": "26  置杯",
+      "frame": 3262,
+      "lens": 54.0,
+      "aperture": 7.1
+    },
+    {
+      "name": "27  客此",
+      "frame": 3324,
+      "lens": 50.0,
+      "aperture": 0
+    },
+    {
+      "name": "28  一揖",
+      "frame": 3426,
+      "lens": 32.0,
+      "aperture": 0
+    },
+    {
+      "name": "29  下船",
+      "frame": 3553,
+      "lens": 38.0,
+      "aperture": 0
+    },
+    {
+      "name": "30  相扶",
+      "frame": 3649,
+      "lens": 37.0,
+      "aperture": 0
+    },
+    {
+      "name": "31  回缆",
+      "frame": 3684,
+      "lens": 61.0,
+      "aperture": 8.0
+    },
+    {
+      "name": "32  离岸",
+      "frame": 3707,
+      "lens": 54.0,
+      "aperture": 7.1
+    },
+    {
+      "name": "33  回望",
+      "frame": 3739,
+      "lens": 41.0,
+      "aperture": 6.3
+    },
+    {
+      "name": "34  痴人",
+      "frame": 3861,
+      "lens": 64.0,
+      "aperture": 6.3
+    },
+    {
+      "name": "35  无言",
+      "frame": 3988,
+      "lens": 69.0,
+      "aperture": 6.3
+    },
+    {
+      "name": "36  灯影",
+      "frame": 4088,
+      "lens": 40.0,
+      "aperture": 0
+    },
+    {
+      "name": "37  又归于寂静",
+      "frame": 4177,
+      "lens": 118.0,
+      "aperture": 0
+    }
+  ],
+  "fps": 24,
+  "seconds": 180,
+  "matches_direct_render": {
+    "209": {
+      "max": 0,
+      "mean": 0.0
+    },
+    "481": {
+      "max": 0,
+      "mean": 0.0
+    },
+    "2439": {
+      "max": 0,
+      "mean": 0.0
+    }
+  },
+  "audio": {
+    "stereo_samples": 8640000,
+    "max_pcm_difference": 0,
+    "additional_samples_export": 512
+  },
+  "checkpoint_reused": 3,
+  "conditions": "Three camera/VSE render comparisons at 384x216, 2 samples. Full-length stereo comparison. Full-resolution frames checked separately.",
+  "status": "PASS"
+}

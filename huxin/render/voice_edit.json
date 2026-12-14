@@ -1,0 +1,1246 @@
+{
+  "language": "zh",
+  "fps": 24,
+  "rate": 48000,
+  "seconds": 180,
+  "method": "Qwen3-TTS VoiceDesign + Base, forced alignment, manual edit by phrase",
+  "gain_db": -0.3,
+  "integrated": {
+    "lufs": -17.5,
+    "dbtp": -1.7,
+    "range": 22.2
+  },
+  "sha256": "9eece276067f55708c0f5fea6c5eeb32f1ce754f4620693e6e7412f937f71fb5",
+  "cues": [
+    {
+      "id": 1,
+      "text": "崇祯五年十二月，余住西湖。",
+      "actor": "余",
+      "take": "yuB",
+      "take_hash": "76000ca1f83e9a310f731d26a0671bba6ece5e62d6b1bcb9183871b6e66dda96",
+      "inpoint": 0,
+      "outpoint": 3.53,
+      "trim": null,
+      "pcm_start": 1.675,
+      "pcm_stop": 5.205,
+      "spoken_start": 1.755,
+      "spoken_end": 4.715,
+      "chars": [
+        {
+          "char": "崇",
+          "start": 1.755,
+          "end": 1.995
+        },
+        {
+          "char": "祯",
+          "start": 1.995,
+          "end": 2.235
+        },
+        {
+          "char": "五",
+          "start": 2.235,
+          "end": 2.315
+        },
+        {
+          "char": "年",
+          "start": 2.315,
+          "end": 2.475
+        },
+        {
+          "char": "十",
+          "start": 2.475,
+          "end": 2.715
+        },
+        {
+          "char": "二",
+          "start": 2.715,
+          "end": 2.955
+        },
+        {
+          "char": "月",
+          "start": 2.955,
+          "end": 3.435
+        },
+        {
+          "char": "余",
+          "start": 3.595,
+          "end": 3.835
+        },
+        {
+          "char": "住",
+          "start": 3.835,
+          "end": 3.995
+        },
+        {
+          "char": "西",
+          "start": 3.995,
+          "end": 4.315
+        },
+        {
+          "char": "湖",
+          "start": 4.315,
+          "end": 4.715
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "大雪三日，",
+      "actor": "余",
+      "take": "yuB",
+      "take_hash": "76000ca1f83e9a310f731d26a0671bba6ece5e62d6b1bcb9183871b6e66dda96",
+      "inpoint": 3.58,
+      "outpoint": 4.96,
+      "trim": null,
+      "pcm_start": 7.14,
+      "pcm_stop": 8.52,
+      "spoken_start": 7.32,
+      "spoken_end": 8.36,
+      "chars": [
+        {
+          "char": "大",
+          "start": 7.32,
+          "end": 7.48
+        },
+        {
+          "char": "雪",
+          "start": 7.48,
+          "end": 7.72
+        },
+        {
+          "char": "三",
+          "start": 7.72,
+          "end": 8.04
+        },
+        {
+          "char": "日",
+          "start": 8.04,
+          "end": 8.36
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "湖中人鸟声俱绝。",
+      "actor": "余",
+      "take": "yuB",
+      "take_hash": "76000ca1f83e9a310f731d26a0671bba6ece5e62d6b1bcb9183871b6e66dda96",
+      "inpoint": 4.96,
+      "outpoint": 7.83,
+      "trim": null,
+      "pcm_start": 9.28,
+      "pcm_stop": 12.15,
+      "spoken_start": 9.84,
+      "spoken_end": 11.68,
+      "chars": [
+        {
+          "char": "湖",
+          "start": 9.84,
+          "end": 10.08
+        },
+        {
+          "char": "中",
+          "start": 10.08,
+          "end": 10.32
+        },
+        {
+          "char": "人",
+          "start": 10.32,
+          "end": 10.56
+        },
+        {
+          "char": "鸟",
+          "start": 10.56,
+          "end": 10.72
+        },
+        {
+          "char": "声",
+          "start": 10.72,
+          "end": 11.04
+        },
+        {
+          "char": "俱",
+          "start": 11.04,
+          "end": 11.2
+        },
+        {
+          "char": "绝",
+          "start": 11.2,
+          "end": 11.68
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "是日，更定矣。",
+      "actor": "余",
+      "take": "t3g2",
+      "take_hash": "d8b2a31325d98c204b5cc71ad0b7aa752d79659d1cd3fd5751d467a83de16505",
+      "inpoint": 0.36,
+      "outpoint": 2.875,
+      "trim": null,
+      "pcm_start": 20.625,
+      "pcm_stop": 23.14,
+      "spoken_start": 20.905,
+      "spoken_end": 22.745,
+      "chars": [
+        {
+          "char": "是",
+          "start": 20.905,
+          "end": 21.225
+        },
+        {
+          "char": "日",
+          "start": 21.225,
+          "end": 21.545
+        },
+        {
+          "char": "更",
+          "start": 21.865,
+          "end": 22.185
+        },
+        {
+          "char": "定",
+          "start": 22.185,
+          "end": 22.425
+        },
+        {
+          "char": "矣",
+          "start": 22.425,
+          "end": 22.745
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "余拏一小舟，",
+      "actor": "余",
+      "take": "yuB_g02_t0",
+      "take_hash": "48f05dcaab080876d79666ca4e5ecdc1c944b9025b14942fb6249145da06aa76",
+      "inpoint": 2.89,
+      "outpoint": 4.49,
+      "trim": null,
+      "pcm_start": 25.53,
+      "pcm_stop": 27.13,
+      "spoken_start": 25.76,
+      "spoken_end": 26.96,
+      "chars": [
+        {
+          "char": "余",
+          "start": 25.76,
+          "end": 26.0
+        },
+        {
+          "char": "拏",
+          "start": 26.0,
+          "end": 26.16
+        },
+        {
+          "char": "一",
+          "start": 26.16,
+          "end": 26.32
+        },
+        {
+          "char": "小",
+          "start": 26.32,
+          "end": 26.56
+        },
+        {
+          "char": "舟",
+          "start": 26.56,
+          "end": 26.96
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "拥毳衣炉火，",
+      "actor": "余",
+      "take": "t4g2",
+      "take_hash": "b5c678dc1cb9c8811e27a19704b122d03a9699d2cad9a1c713a4a0b118c7c2e8",
+      "inpoint": 4.095,
+      "outpoint": 6.125,
+      "trim": null,
+      "pcm_start": 33.975,
+      "pcm_stop": 36.005,
+      "spoken_start": 34.12,
+      "spoken_end": 35.96,
+      "chars": [
+        {
+          "char": "拥",
+          "start": 34.12,
+          "end": 34.36
+        },
+        {
+          "char": "毳",
+          "start": 34.36,
+          "end": 34.6
+        },
+        {
+          "char": "衣",
+          "start": 34.6,
+          "end": 35.0
+        },
+        {
+          "char": "炉",
+          "start": 35.24,
+          "end": 35.56
+        },
+        {
+          "char": "火",
+          "start": 35.56,
+          "end": 35.96
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "独往湖心亭看雪。",
+      "actor": "余",
+      "take": "t3g2",
+      "take_hash": "d8b2a31325d98c204b5cc71ad0b7aa752d79659d1cd3fd5751d467a83de16505",
+      "inpoint": 6.05,
+      "outpoint": 8.32,
+      "trim": null,
+      "pcm_start": 38.71,
+      "pcm_stop": 40.98,
+      "spoken_start": 38.82,
+      "spoken_end": 40.9,
+      "chars": [
+        {
+          "char": "独",
+          "start": 38.82,
+          "end": 39.06
+        },
+        {
+          "char": "往",
+          "start": 39.06,
+          "end": 39.22
+        },
+        {
+          "char": "湖",
+          "start": 39.22,
+          "end": 39.38
+        },
+        {
+          "char": "心",
+          "start": 39.38,
+          "end": 39.62
+        },
+        {
+          "char": "亭",
+          "start": 39.62,
+          "end": 40.02
+        },
+        {
+          "char": "看",
+          "start": 40.34,
+          "end": 40.58
+        },
+        {
+          "char": "雪",
+          "start": 40.58,
+          "end": 40.9
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "雾凇沆砀，",
+      "actor": "余",
+      "take": "yuB_g03_t1",
+      "take_hash": "6e01cca96543e70f5255537a0637c47dd42a6dfc902a84f28edd11e526b739ed",
+      "inpoint": 0.045,
+      "outpoint": 2.23,
+      "trim": null,
+      "pcm_start": 46.73,
+      "pcm_stop": 48.915,
+      "spoken_start": 46.925,
+      "spoken_end": 48.685,
+      "chars": [
+        {
+          "char": "雾",
+          "start": 46.925,
+          "end": 47.085
+        },
+        {
+          "char": "凇",
+          "start": 47.085,
+          "end": 47.485
+        },
+        {
+          "char": "沆",
+          "start": 48.045,
+          "end": 48.365
+        },
+        {
+          "char": "砀",
+          "start": 48.365,
+          "end": 48.685
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "天与云、与山、与水，",
+      "actor": "余",
+      "take": "yuB_g03_t1",
+      "take_hash": "6e01cca96543e70f5255537a0637c47dd42a6dfc902a84f28edd11e526b739ed",
+      "inpoint": 2.26,
+      "outpoint": 5.919,
+      "trim": null,
+      "pcm_start": 49.15,
+      "pcm_stop": 52.809,
+      "spoken_start": 49.93,
+      "spoken_end": 52.65,
+      "chars": [
+        {
+          "char": "天",
+          "start": 49.93,
+          "end": 50.25
+        },
+        {
+          "char": "与",
+          "start": 50.25,
+          "end": 50.57
+        },
+        {
+          "char": "云",
+          "start": 50.57,
+          "end": 50.89
+        },
+        {
+          "char": "与",
+          "start": 51.05,
+          "end": 51.29
+        },
+        {
+          "char": "山",
+          "start": 51.29,
+          "end": 51.77
+        },
+        {
+          "char": "与",
+          "start": 52.01,
+          "end": 52.17
+        },
+        {
+          "char": "水",
+          "start": 52.17,
+          "end": 52.65
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "上下一白。",
+      "actor": "余",
+      "take": "yuB_g03_t1",
+      "take_hash": "6e01cca96543e70f5255537a0637c47dd42a6dfc902a84f28edd11e526b739ed",
+      "inpoint": 5.92,
+      "outpoint": 7.6,
+      "trim": null,
+      "pcm_start": 54.155,
+      "pcm_stop": 55.835,
+      "spoken_start": 54.635,
+      "spoken_end": 55.755,
+      "chars": [
+        {
+          "char": "上",
+          "start": 54.635,
+          "end": 54.955
+        },
+        {
+          "char": "下",
+          "start": 54.955,
+          "end": 55.115
+        },
+        {
+          "char": "一",
+          "start": 55.115,
+          "end": 55.275
+        },
+        {
+          "char": "白",
+          "start": 55.275,
+          "end": 55.755
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "湖上影子，",
+      "actor": "余",
+      "take": "t4g4",
+      "take_hash": "eba1c3f2208c1e1084e9a8bfe8fc02f152374663354411a6b57aed76bdafb80b",
+      "inpoint": 0.02,
+      "outpoint": 1.52,
+      "trim": null,
+      "pcm_start": 57.48,
+      "pcm_stop": 58.98,
+      "spoken_start": 57.62,
+      "spoken_end": 58.58,
+      "chars": [
+        {
+          "char": "湖",
+          "start": 57.62,
+          "end": 57.86
+        },
+        {
+          "char": "上",
+          "start": 57.86,
+          "end": 58.02
+        },
+        {
+          "char": "影",
+          "start": 58.02,
+          "end": 58.34
+        },
+        {
+          "char": "子",
+          "start": 58.34,
+          "end": 58.58
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "惟长堤一痕，",
+      "actor": "余",
+      "take": "t4g4",
+      "take_hash": "eba1c3f2208c1e1084e9a8bfe8fc02f152374663354411a6b57aed76bdafb80b",
+      "inpoint": 1.88,
+      "outpoint": 4.48,
+      "trim": null,
+      "pcm_start": 59.967,
+      "pcm_stop": 62.567,
+      "spoken_start": 60.247,
+      "spoken_end": 62.247,
+      "chars": [
+        {
+          "char": "惟",
+          "start": 60.247,
+          "end": 60.487
+        },
+        {
+          "char": "长",
+          "start": 60.487,
+          "end": 60.807
+        },
+        {
+          "char": "堤",
+          "start": 60.807,
+          "end": 61.127
+        },
+        {
+          "char": "一",
+          "start": 61.607,
+          "end": 61.767
+        },
+        {
+          "char": "痕",
+          "start": 61.767,
+          "end": 62.247
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "湖心亭一点，",
+      "actor": "余",
+      "take": "t4g4",
+      "take_hash": "eba1c3f2208c1e1084e9a8bfe8fc02f152374663354411a6b57aed76bdafb80b",
+      "inpoint": 4.7,
+      "outpoint": 6.58,
+      "trim": null,
+      "pcm_start": 62.82,
+      "pcm_stop": 64.7,
+      "spoken_start": 63.08,
+      "spoken_end": 64.44,
+      "chars": [
+        {
+          "char": "湖",
+          "start": 63.08,
+          "end": 63.32
+        },
+        {
+          "char": "心",
+          "start": 63.32,
+          "end": 63.56
+        },
+        {
+          "char": "亭",
+          "start": 63.56,
+          "end": 63.72
+        },
+        {
+          "char": "一",
+          "start": 63.72,
+          "end": 63.96
+        },
+        {
+          "char": "点",
+          "start": 63.96,
+          "end": 64.44
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "与余舟一芥，",
+      "actor": "余",
+      "take": "t4g4",
+      "take_hash": "eba1c3f2208c1e1084e9a8bfe8fc02f152374663354411a6b57aed76bdafb80b",
+      "inpoint": 6.65,
+      "outpoint": 9.155,
+      "trim": null,
+      "pcm_start": 65.435,
+      "pcm_stop": 67.94,
+      "spoken_start": 65.665,
+      "spoken_end": 67.665,
+      "chars": [
+        {
+          "char": "与",
+          "start": 65.665,
+          "end": 66.065
+        },
+        {
+          "char": "余",
+          "start": 66.065,
+          "end": 66.145
+        },
+        {
+          "char": "舟",
+          "start": 66.145,
+          "end": 66.465
+        },
+        {
+          "char": "一",
+          "start": 66.945,
+          "end": 67.185
+        },
+        {
+          "char": "芥",
+          "start": 67.185,
+          "end": 67.665
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "舟中人两三粒而已。",
+      "actor": "余",
+      "take": "t4g4",
+      "take_hash": "eba1c3f2208c1e1084e9a8bfe8fc02f152374663354411a6b57aed76bdafb80b",
+      "inpoint": 9.28,
+      "outpoint": 12.08,
+      "trim": null,
+      "pcm_start": 68.152,
+      "pcm_stop": 70.952,
+      "spoken_start": 68.472,
+      "spoken_end": 70.872,
+      "chars": [
+        {
+          "char": "舟",
+          "start": 68.472,
+          "end": 68.712
+        },
+        {
+          "char": "中",
+          "start": 68.712,
+          "end": 68.872
+        },
+        {
+          "char": "人",
+          "start": 68.872,
+          "end": 69.272
+        },
+        {
+          "char": "两",
+          "start": 69.752,
+          "end": 69.992
+        },
+        {
+          "char": "三",
+          "start": 69.992,
+          "end": 70.312
+        },
+        {
+          "char": "粒",
+          "start": 70.312,
+          "end": 70.392
+        },
+        {
+          "char": "而",
+          "start": 70.392,
+          "end": 70.632
+        },
+        {
+          "char": "已",
+          "start": 70.632,
+          "end": 70.872
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "到亭上，",
+      "actor": "余",
+      "take": "t3g5",
+      "take_hash": "670ec5ce4df9871a7b579474962de564874891e9609db55c6cd83538d090c15c",
+      "inpoint": 0.1,
+      "outpoint": 1.435,
+      "trim": null,
+      "pcm_start": 88.2,
+      "pcm_stop": 89.535,
+      "spoken_start": 88.5,
+      "spoken_end": 89.3,
+      "chars": [
+        {
+          "char": "到",
+          "start": 88.5,
+          "end": 88.66
+        },
+        {
+          "char": "亭",
+          "start": 88.66,
+          "end": 88.9
+        },
+        {
+          "char": "上",
+          "start": 88.9,
+          "end": 89.3
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "有两人铺毡对坐，",
+      "actor": "余",
+      "take": "t3g5",
+      "take_hash": "670ec5ce4df9871a7b579474962de564874891e9609db55c6cd83538d090c15c",
+      "inpoint": 1.465,
+      "outpoint": 3.868,
+      "trim": null,
+      "pcm_start": 91.579,
+      "pcm_stop": 93.982,
+      "spoken_start": 91.714,
+      "spoken_end": 93.874,
+      "chars": [
+        {
+          "char": "有",
+          "start": 91.714,
+          "end": 91.954
+        },
+        {
+          "char": "两",
+          "start": 91.954,
+          "end": 92.194
+        },
+        {
+          "char": "人",
+          "start": 92.194,
+          "end": 92.514
+        },
+        {
+          "char": "铺",
+          "start": 92.914,
+          "end": 93.074
+        },
+        {
+          "char": "毡",
+          "start": 93.074,
+          "end": 93.314
+        },
+        {
+          "char": "对",
+          "start": 93.314,
+          "end": 93.474
+        },
+        {
+          "char": "坐",
+          "start": 93.474,
+          "end": 93.874
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "一童子烧酒，炉正沸。",
+      "actor": "余",
+      "take": "t3g5",
+      "take_hash": "670ec5ce4df9871a7b579474962de564874891e9609db55c6cd83538d090c15c",
+      "inpoint": 3.88,
+      "outpoint": 6.95,
+      "trim": null,
+      "pcm_start": 94.366,
+      "pcm_stop": 97.436,
+      "spoken_start": 94.886,
+      "spoken_end": 97.126,
+      "chars": [
+        {
+          "char": "一",
+          "start": 94.886,
+          "end": 95.046
+        },
+        {
+          "char": "童",
+          "start": 95.046,
+          "end": 95.286
+        },
+        {
+          "char": "子",
+          "start": 95.286,
+          "end": 95.446
+        },
+        {
+          "char": "烧",
+          "start": 95.446,
+          "end": 95.766
+        },
+        {
+          "char": "酒",
+          "start": 95.766,
+          "end": 96.246
+        },
+        {
+          "char": "炉",
+          "start": 96.326,
+          "end": 96.566
+        },
+        {
+          "char": "正",
+          "start": 96.566,
+          "end": 96.726
+        },
+        {
+          "char": "沸",
+          "start": 96.726,
+          "end": 97.126
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "见余大喜曰，",
+      "actor": "余",
+      "take": "yuB_g05_t0",
+      "take_hash": "2d1d1d0ae432e650391d9a3356eb1224af68233cb8f1969565c59774de4c538a",
+      "inpoint": 6.28,
+      "outpoint": 8.4,
+      "trim": null,
+      "pcm_start": 98.27,
+      "pcm_stop": 100.39,
+      "spoken_start": 98.55,
+      "spoken_end": 100.31,
+      "chars": [
+        {
+          "char": "见",
+          "start": 98.55,
+          "end": 98.87
+        },
+        {
+          "char": "余",
+          "start": 98.87,
+          "end": 99.27
+        },
+        {
+          "char": "大",
+          "start": 99.51,
+          "end": 99.75
+        },
+        {
+          "char": "喜",
+          "start": 99.75,
+          "end": 99.99
+        },
+        {
+          "char": "曰",
+          "start": 99.99,
+          "end": 100.31
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "湖中焉得更有此人！",
+      "actor": "客",
+      "take": "echo3",
+      "take_hash": "447299d6fac745f5b9d4394bef48cd2ded9d70952794cecc7dbb9809a95d2fb0",
+      "inpoint": 0,
+      "outpoint": 3.6,
+      "trim": null,
+      "pcm_start": 100.595,
+      "pcm_stop": 104.195,
+      "spoken_start": 101.475,
+      "spoken_end": 104.115,
+      "chars": [
+        {
+          "char": "湖",
+          "start": 101.475,
+          "end": 101.715
+        },
+        {
+          "char": "中",
+          "start": 101.715,
+          "end": 101.955
+        },
+        {
+          "char": "焉",
+          "start": 101.955,
+          "end": 102.275
+        },
+        {
+          "char": "得",
+          "start": 102.275,
+          "end": 102.675
+        },
+        {
+          "char": "更",
+          "start": 102.995,
+          "end": 103.315
+        },
+        {
+          "char": "有",
+          "start": 103.315,
+          "end": 103.475
+        },
+        {
+          "char": "此",
+          "start": 103.475,
+          "end": 103.795
+        },
+        {
+          "char": "人",
+          "start": 103.795,
+          "end": 104.115
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "拉余同饮，",
+      "actor": "余",
+      "take": "t3g6",
+      "take_hash": "2e26bdb6c1c281b5d809a9c863576c18d40619e3a3b86f4314b673af0a45d92b",
+      "inpoint": 0.06,
+      "outpoint": 1.56,
+      "trim": null,
+      "pcm_start": 106.3,
+      "pcm_stop": 107.8,
+      "spoken_start": 106.48,
+      "spoken_end": 107.52,
+      "chars": [
+        {
+          "char": "拉",
+          "start": 106.48,
+          "end": 106.8
+        },
+        {
+          "char": "余",
+          "start": 106.8,
+          "end": 106.96
+        },
+        {
+          "char": "同",
+          "start": 106.96,
+          "end": 107.2
+        },
+        {
+          "char": "饮",
+          "start": 107.2,
+          "end": 107.52
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "余强饮三大白而别。",
+      "actor": "余",
+      "take": "t3g6",
+      "take_hash": "2e26bdb6c1c281b5d809a9c863576c18d40619e3a3b86f4314b673af0a45d92b",
+      "inpoint": 1.61,
+      "outpoint": 4.48,
+      "trim": null,
+      "pcm_start": 132.965,
+      "pcm_stop": 135.835,
+      "spoken_start": 133.195,
+      "spoken_end": 135.835,
+      "chars": [
+        {
+          "char": "余",
+          "start": 133.195,
+          "end": 133.435
+        },
+        {
+          "char": "强",
+          "start": 133.435,
+          "end": 133.755
+        },
+        {
+          "char": "饮",
+          "start": 133.755,
+          "end": 133.915
+        },
+        {
+          "char": "三",
+          "start": 133.915,
+          "end": 134.155
+        },
+        {
+          "char": "大",
+          "start": 134.155,
+          "end": 134.395
+        },
+        {
+          "char": "白",
+          "start": 134.395,
+          "end": 134.795
+        },
+        {
+          "char": "而",
+          "start": 135.195,
+          "end": 135.435
+        },
+        {
+          "char": "别",
+          "start": 135.435,
+          "end": 135.835
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "问其姓氏，",
+      "actor": "余",
+      "take": "yuB_g07_t0",
+      "take_hash": "83585b8048e5e92baa21895817bc6ea1e4134f08845d868b177589b8924b0074",
+      "inpoint": 0.12,
+      "outpoint": 1.687,
+      "trim": null,
+      "pcm_start": 139.665,
+      "pcm_stop": 141.232,
+      "spoken_start": 140.025,
+      "spoken_end": 141.145,
+      "chars": [
+        {
+          "char": "问",
+          "start": 140.025,
+          "end": 140.185
+        },
+        {
+          "char": "其",
+          "start": 140.185,
+          "end": 140.345
+        },
+        {
+          "char": "姓",
+          "start": 140.345,
+          "end": 140.665
+        },
+        {
+          "char": "氏",
+          "start": 140.665,
+          "end": 141.145
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "是金陵人，客此。",
+      "actor": "余",
+      "take": "yuB_g07_t0",
+      "take_hash": "83585b8048e5e92baa21895817bc6ea1e4134f08845d868b177589b8924b0074",
+      "inpoint": 1.693,
+      "outpoint": 4.0,
+      "trim": null,
+      "pcm_start": 142.933,
+      "pcm_stop": 145.24,
+      "spoken_start": 143.0,
+      "spoken_end": 145.16,
+      "chars": [
+        {
+          "char": "是",
+          "start": 143.0,
+          "end": 143.24
+        },
+        {
+          "char": "金",
+          "start": 143.24,
+          "end": 143.48
+        },
+        {
+          "char": "陵",
+          "start": 143.48,
+          "end": 143.64
+        },
+        {
+          "char": "人",
+          "start": 143.64,
+          "end": 143.96
+        },
+        {
+          "char": "客",
+          "start": 144.52,
+          "end": 144.76
+        },
+        {
+          "char": "此",
+          "start": 144.76,
+          "end": 145.16
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "及下船，",
+      "actor": "余",
+      "take": "t3g8",
+      "take_hash": "28841379b42377ab80c0179d84d834ef2ba08291506f4813d1aa489d6ddec0b6",
+      "inpoint": 0.155,
+      "outpoint": 1.564,
+      "trim": null,
+      "pcm_start": 150.72,
+      "pcm_stop": 152.129,
+      "spoken_start": 150.965,
+      "spoken_end": 151.925,
+      "chars": [
+        {
+          "char": "及",
+          "start": 150.965,
+          "end": 151.125
+        },
+        {
+          "char": "下",
+          "start": 151.125,
+          "end": 151.365
+        },
+        {
+          "char": "船",
+          "start": 151.365,
+          "end": 151.925
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "舟子喃喃曰，",
+      "actor": "余",
+      "take": "yuB_g08_t1",
+      "take_hash": "af67a3ea691f00513928b59aa20e914b842cbe986a35556a630d3091c3ceb5ec",
+      "inpoint": 1.68,
+      "outpoint": 3.36,
+      "trim": null,
+      "pcm_start": 157.28,
+      "pcm_stop": 158.96,
+      "spoken_start": 157.76,
+      "spoken_end": 158.88,
+      "chars": [
+        {
+          "char": "舟",
+          "start": 157.76,
+          "end": 157.92
+        },
+        {
+          "char": "子",
+          "start": 157.92,
+          "end": 158.08
+        },
+        {
+          "char": "喃",
+          "start": 158.08,
+          "end": 158.32
+        },
+        {
+          "char": "喃",
+          "start": 158.32,
+          "end": 158.56
+        },
+        {
+          "char": "曰",
+          "start": 158.56,
+          "end": 158.88
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "莫说相公痴，更有痴似相公者。",
+      "actor": "舟子",
+      "take": "zhouL",
+      "take_hash": "1e62361ce5ea7d3c61d6bb1919f50f776154199390b45cfcbba252d8e106781c",
+      "inpoint": 0.24,
+      "outpoint": 5.54,
+      "trim": [
+        2.42,
+        2.63
+      ],
+      "pcm_start": 160.99,
+      "pcm_stop": 166.08,
+      "spoken_start": 161.23,
+      "spoken_end": 165.5,
+      "chars": [
+        {
+          "char": "莫",
+          "start": 161.23,
+          "end": 161.55
+        },
+        {
+          "char": "说",
+          "start": 161.55,
+          "end": 161.87
+        },
+        {
+          "char": "相",
+          "start": 161.87,
+          "end": 162.27
+        },
+        {
+          "char": "公",
+          "start": 162.27,
+          "end": 162.51
+        },
+        {
+          "char": "痴",
+          "start": 162.51,
+          "end": 163.07
+        },
+        {
+          "char": "更",
+          "start": 163.42,
+          "end": 163.74
+        },
+        {
+          "char": "有",
+          "start": 163.74,
+          "end": 163.9
+        },
+        {
+          "char": "痴",
+          "start": 163.9,
+          "end": 164.3
+        },
+        {
+          "char": "似",
+          "start": 164.3,
+          "end": 164.62
+        },
+        {
+          "char": "相",
+          "start": 164.62,
+          "end": 165.1
+        },
+        {
+          "char": "公",
+          "start": 165.1,
+          "end": 165.34
+        },
+        {
+          "char": "者",
+          "start": 165.34,
+          "end": 165.5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "geometry": "3840 x 2160",
+  "samples": 32,
+  "denoise": "OIDN GPU",
+  "camera": 1,
+  "engine": "4.5.6 Cycles OptiX",
+  "window": 41,
+  "interval_seconds": 0.5,
+  "method": "Wall-clock time fitted to frame completions in each stable interval. Sum of worker frame times divided by the lane count is also reported.",
+  "runs": [
+    {
+      "lanes": 5,
+      "first": 11,
+      "last": 51,
+      "n": 41,
+      "worker_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "wall_s_per_frame": 3.6044,
+      "worker_s_per_frame": 3.5824,
+      "frames_per_min": 16.65,
+      "util": 98.64,
+      "peak_mem": 33012.0,
+      "watts": 323.57,
+      "peak_temp": 73.0,
+      "valid": true
+    },
+    {
+      "lanes": 6,
+      "first": 93,
+      "last": 133,
+      "n": 41,
+      "worker_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "wall_s_per_frame": 3.4622,
+      "worker_s_per_frame": 3.4597,
+      "frames_per_min": 17.33,
+      "util": 97.89,
+      "peak_mem": 39559.0,
+      "watts": 317.62,
+      "peak_temp": 72.0,
+      "valid": true
+    },
+    {
+      "lanes": 7,
+      "first": 167,
+      "last": 207,
+      "n": 41,
+      "worker_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "wall_s_per_frame": 3.445,
+      "worker_s_per_frame": 3.4321,
+      "frames_per_min": 17.42,
+      "util": 99.07,
+      "peak_mem": 46055.0,
+      "watts": 320.3,
+      "peak_temp": 73.0,
+      "valid": true
+    },
+    {
+      "lanes": 4,
+      "first": 234,
+      "last": 274,
+      "n": 41,
+      "worker_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "wall_s_per_frame": 3.5064,
+      "worker_s_per_frame": 3.4865,
+      "frames_per_min": 17.11,
+      "util": 97.2,
+      "peak_mem": 46149.0,
+      "watts": 319.66,
+      "peak_temp": 74.0,
+      "valid": true
+    }
+  ],
+  "fastest": 7
+}

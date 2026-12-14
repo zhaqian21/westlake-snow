@@ -1,0 +1,330 @@
+{
+  "huxin/animation/audit_edit.py": [
+    "studio",
+    "finalsrc/audit_edit.py"
+  ],
+  "huxin/modeling/brazier.py": [
+    "studio",
+    "finalsrc/brazier.py"
+  ],
+  "huxin/modeling/cast.py": [
+    "studio",
+    "finalsrc/cast.py"
+  ],
+  "huxin/modeling/china.py": [
+    "studio",
+    "finalsrc/china.py"
+  ],
+  "huxin/modeling/complexion.py": [
+    "studio",
+    "finalsrc/complexion.py"
+  ],
+  "huxin/animation/contact.py": [
+    "studio",
+    "finalsrc/contact.py"
+  ],
+  "huxin/modeling/core.py": [
+    "studio",
+    "finalsrc/core.py"
+  ],
+  "huxin/modeling/costumes.py": [
+    "studio",
+    "finalsrc/costumes.py"
+  ],
+  "huxin/modeling/detail.py": [
+    "studio",
+    "finalsrc/detail.py"
+  ],
+  "huxin/modeling/faceplus.py": [
+    "studio",
+    "finalsrc/faceplus.py"
+  ],
+  "huxin/modeling/film.py": [
+    "studio",
+    "finalsrc/film.py"
+  ],
+  "huxin/modeling/groom.py": [
+    "studio",
+    "finalsrc/groom.py"
+  ],
+  "huxin/animation/guest.py": [
+    "studio",
+    "finalsrc/guest.py"
+  ],
+  "huxin/modeling/island.py": [
+    "studio",
+    "finalsrc/island.py"
+  ],
+  "huxin/modeling/lake.py": [
+    "studio",
+    "finalsrc/lake.py"
+  ],
+  "huxin/modeling/level.py": [
+    "studio",
+    "finalsrc/level.py"
+  ],
+  "huxin/modeling/light.py": [
+    "studio",
+    "finalsrc/light.py"
+  ],
+  "huxin/modeling/objects.py": [
+    "studio",
+    "finalsrc/objects.py"
+  ],
+  "huxin/modeling/opening.py": [
+    "studio",
+    "finalsrc/opening.py"
+  ],
+  "huxin/animation/performance.py": [
+    "studio",
+    "finalsrc/performance.py"
+  ],
+  "huxin/animation/rig.py": [
+    "studio",
+    "finalsrc/rig.py"
+  ],
+  "huxin/animation/sculling.py": [
+    "studio",
+    "finalsrc/sculling.py"
+  ],
+  "huxin/modeling/shore_detail.py": [
+    "studio",
+    "finalsrc/shore_detail.py"
+  ],
+  "huxin/modeling/skiff.py": [
+    "studio",
+    "finalsrc/skiff.py"
+  ],
+  "huxin/animation/story.py": [
+    "studio",
+    "finalsrc/story.py"
+  ],
+  "huxin/modeling/study.py": [
+    "studio",
+    "finalsrc/study.py"
+  ],
+  "huxin/modeling/textile.py": [
+    "studio",
+    "finalsrc/textile.py"
+  ],
+  "huxin/animation/timeline.py": [
+    "studio",
+    "finalsrc/timeline.py"
+  ],
+  "huxin/animation/whiskers.py": [
+    "studio",
+    "finalsrc/whiskers.py"
+  ],
+  "huxin/modeling/winter.py": [
+    "studio",
+    "finalsrc/winter.py"
+  ],
+  "huxin/editing/conform.py": [
+    "studio",
+    "tools/conform.py"
+  ],
+  "huxin/editing/film.j2": [
+    "studio",
+    "tools/film.j2"
+  ],
+  "huxin/editing/finalpages.py": [
+    "studio",
+    "tools/finalpages.py"
+  ],
+  "huxin/editing/master_review.py": [
+    "studio",
+    "tools/master_review.py"
+  ],
+  "huxin/editing/pick_frames.py": [
+    "studio",
+    "tools/pick_frames.py"
+  ],
+  "huxin/editing/publish_album.py": [
+    "studio",
+    "tools/publish_album.py"
+  ],
+  "huxin/editing/recut.py": [
+    "studio",
+    "tools/recut.py"
+  ],
+  "huxin/render/assemble.py": [
+    "studio",
+    "master/assemble.py"
+  ],
+  "huxin/render/blender-4.5.6.sha256": [
+    "studio",
+    "master/blender-4.5.6.sha256"
+  ],
+  "huxin/render/frames.py": [
+    "studio",
+    "master/frames.py"
+  ],
+  "huxin/render/Huxin.ass": [
+    "studio",
+    "master/Huxin.ass"
+  ],
+  "huxin/render/Huxin.zh.srt": [
+    "studio",
+    "master/Huxin.zh.srt"
+  ],
+  "huxin/render/native_check.json": [
+    "studio",
+    "master/native_check.json"
+  ],
+  "huxin/render/portrait.json": [
+    "studio",
+    "master/portrait.json"
+  ],
+  "huxin/render/portrait_preflight.json": [
+    "studio",
+    "master/portrait_preflight.json"
+  ],
+  "huxin/render/prepare.py": [
+    "studio",
+    "master/prepare.py"
+  ],
+  "huxin/render/redub.py": [
+    "studio",
+    "master/redub.py"
+  ],
+  "huxin/render/run.sh": [
+    "studio",
+    "master/run.sh"
+  ],
+  "huxin/render/shots.json": [
+    "studio",
+    "master/shots.json"
+  ],
+  "huxin/render/speech.json": [
+    "studio",
+    "master/speech.json"
+  ],
+  "huxin/render/verify_scene.py": [
+    "studio",
+    "master/verify_scene.py"
+  ],
+  "huxin/render/voice_edit.json": [
+    "studio",
+    "master/voice_edit.json"
+  ],
+  "huxin/render/warm.json": [
+    "studio",
+    "master/warm.json"
+  ],
+  "huxin/voice/final_mix.py": [
+    "studio",
+    "voice/final_mix.py"
+  ],
+  "huxin/voice/foley.py": [
+    "studio",
+    "voice/foley.py"
+  ],
+  "huxin/voice/trio.py": [
+    "studio",
+    "voice/trio.py"
+  ],
+  "huxin/voice/src/align.py": [
+    "studio",
+    "voice/src/align.py"
+  ],
+  "huxin/voice/src/model_files.py": [
+    "studio",
+    "voice/src/model_files.py"
+  ],
+  "huxin/voice/src/reading.py": [
+    "studio",
+    "voice/src/reading.py"
+  ],
+  "huxin/voice/src/session.py": [
+    "studio",
+    "voice/src/session.py"
+  ],
+  "huxin/voice/src/speak.py": [
+    "studio",
+    "voice/src/speak.py"
+  ],
+  "huxin/voice/src/speech.json": [
+    "studio",
+    "voice/src/speech.json"
+  ],
+  "huxin/voice/src/start_studio.sh": [
+    "studio",
+    "voice/src/start_studio.sh"
+  ],
+  "huxin/voice/src/studio.py": [
+    "studio",
+    "voice/src/studio.py"
+  ],
+  "westlake/render/encode.py": [
+    "westlake",
+    "encode.py"
+  ],
+  "westlake/render/render.py": [
+    "westlake",
+    "render.py"
+  ],
+  "westlake/render/run.sh": [
+    "westlake",
+    "run.sh"
+  ],
+  "westlake/modeling/rebuild.py": [
+    "westlake",
+    "Rebuild/rebuild.py"
+  ],
+  "westlake/modeling/architecture.py": [
+    "westlake",
+    "Rebuild/src/architecture.py"
+  ],
+  "westlake/modeling/decor.py": [
+    "westlake",
+    "Rebuild/src/decor.py"
+  ],
+  "westlake/modeling/fields.py": [
+    "westlake",
+    "Rebuild/src/fields.py"
+  ],
+  "westlake/modeling/geo.py": [
+    "westlake",
+    "Rebuild/src/geo.py"
+  ],
+  "westlake/modeling/grove.py": [
+    "westlake",
+    "Rebuild/src/grove.py"
+  ],
+  "westlake/modeling/lake.py": [
+    "westlake",
+    "Rebuild/src/lake.py"
+  ],
+  "westlake/modeling/look.py": [
+    "westlake",
+    "Rebuild/src/look.py"
+  ],
+  "westlake/modeling/main.py": [
+    "westlake",
+    "Rebuild/src/main.py"
+  ],
+  "westlake/modeling/mist.py": [
+    "westlake",
+    "Rebuild/src/mist.py"
+  ],
+  "westlake/modeling/music.py": [
+    "westlake",
+    "Rebuild/src/music.py"
+  ],
+  "westlake/modeling/prepare.py": [
+    "westlake",
+    "Rebuild/src/prepare.py"
+  ],
+  "westlake/modeling/production.py": [
+    "westlake",
+    "Rebuild/src/production.py"
+  ],
+  "westlake/modeling/stage.py": [
+    "westlake",
+    "Rebuild/src/stage.py"
+  ],
+  "westlake/modeling/stems.py": [
+    "westlake",
+    "Rebuild/src/stems.py"
+  ]
+}
